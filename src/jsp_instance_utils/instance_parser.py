@@ -5,6 +5,9 @@ import pathlib as pl
 
 log = logging.getLogger(__name__)
 
+# marks missing operations of jobs that have fewer operations than the longest job of the instance
+PADDING_VALUE = -1
+
 
 def parse_jps_standard_specification(instance_path: pl.Path) -> (np.ndarray, np.ndarray):
     """
@@ -52,8 +55,11 @@ def parse_jps_standard_specification(instance_path: pl.Path) -> (np.ndarray, np.
             ...
         ]
 
+    Jobs may have different numbers of operations and may visit a machine more than once. Jobs with fewer operations
+    than the longest job are padded with -1 at the end, in the machine order as well as in the processing times.
+
     :param instance_path:   path to the jsp instance
-    :return:                jsp as numpy array, standard style jsp numpy array
+    :return:                jsp as numpy array of shape (2, n_jobs, max_operations), standard style jsp numpy array
     """
 
     log.info(f"parsing file '{instance_path}'")
@@ -73,13 +79,22 @@ def parse_jps_standard_specification(instance_path: pl.Path) -> (np.ndarray, np.
     log.info(f"instance appears to contain {n_jobs} jobs, {n_machines} machines")
 
     # lines str array to numpy array
-    std_matrix = np.array([[int(entry) for entry in strg_line.split()] for strg_line in lines])
+    rows = [[int(entry) for entry in strg_line.split()] for strg_line in lines if strg_line.strip()]
 
-    # infer instance size from data and check validity
-    n, m = std_matrix.shape
+    # check validity
+    assert len(rows) == n_jobs, f"file does not follow specification. Expected {n_jobs} jobs but got {len(rows)}"
+    for job, row in enumerate(rows):
+        if len(row) % 2 != 0:  # in standard specification there are two cols per operation
+            raise ValueError(f"file does not follow specification. Job {job} has an odd number of values")
+        if any(not 0 <= machine < n_machines for machine in row[::2]):
+            raise ValueError(f"file does not follow specification. "
+                             f"Job {job} has a machine index outside of 0 to {n_machines - 1}")
+        if any(processing_time < 0 for processing_time in row[1::2]):
+            raise ValueError(f"file does not follow specification. Job {job} has a negative processing time")
 
-    assert n == n_jobs
-    assert m == 2 * n_machines  # in standard specification there are two cols per machine
+    # pad jobs that have fewer operations than the longest job
+    n_cols = max(len(row) for row in rows)
+    std_matrix = np.array([row + [PADDING_VALUE] * (n_cols - len(row)) for row in rows])
 
     job_machine_order = std_matrix[:, ::2]
     job_processing_times = std_matrix[:, 1::2]

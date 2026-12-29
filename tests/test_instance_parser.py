@@ -133,3 +133,28 @@ def test_instance_parser_talliard_on_invalid_instance():
 
         # remove file
         os.remove(fpath)
+
+def test_instance_parser_std_pads_short_jobs(tmp_path):
+    import numpy as np
+
+    path = tmp_path / "padded.txt"
+    path.write_text("3 4\n0 5 2 3 0 4\n1 7\n3 0 1 2\n")  # job 0 visits machine 0 twice
+
+    instance, std_matrix = parse_jps_standard_specification(path)
+
+    assert np.array_equal(instance, [[[0, 2, 0], [1, -1, -1], [3, 1, -1]],
+                                     [[5, 3, 4], [7, -1, -1], [0, 2, -1]]])
+    assert std_matrix.shape == (3, 6)
+
+
+@pytest.mark.parametrize("content", [
+    "1 2\n0 1 1\n",  # missing processing time
+    "1 2\n0 1 2 1\n",  # machine index out of range
+    "1 2\n0 1 -1 -1\n",  # padding is not part of the file format
+    "1 2\n0 -1 1 1\n",  # negative processing time
+])
+def test_instance_parser_std_invalid_file(tmp_path, content):
+    path = tmp_path / "invalid.txt"
+    path.write_text(content)
+    with pytest.raises(ValueError, match="does not follow specification"):
+        parse_jps_standard_specification(path)

@@ -3,6 +3,11 @@
 This section is based on the GitHub Repo [jsspInstancesAndResults](https://github.com/thomasWeise/jsspInstancesAndResults) by Thomas Weise.
 The linked Repo is essentially a equivalent to this one, but for the programming language R.
 
+An overview of the bounds of the benchmark instances is given by [van Hoorn (2017)](https://doi.org/10.1007/s10951-017-0547-8).
+The rows of the `ko`, `lta` and `mt` instances are not part of that survey. Bounds that have been improved since the survey are taken from [JSPLib](https://jsplib.org) (<a href="#JSPLIB">JSPLIB</a>, accessed on 2026-12-29).
+The former makespan of 665 for `abz8` was corrected to 667, because JSPLib reports a lower bound of 667 and only knows a verified solution with a makespan of 667.
+The generated instances `gen0001` to `gen4225` are not listed in the table because of their large number.
+
 The rows have the following meaning:
 
 - `id` the unique identifier of the instance, as used in the literature (unsolved instances are marked in **bold**)
@@ -28,28 +33,28 @@ And, needless to say, it is only populated with the information extracted from t
 |abz5|<a href="#ABZ">ABZ</a>|10|10|1234|<a href="#AC">AC</a>|1234|<a href="#AC">AC</a>|0.04|<a href="#AZ">AZ</a>|
 |abz6|<a href="#ABZ">ABZ</a>|10|10|943|<a href="#AC">AC</a>|943|<a href="#AC">AC</a>|0.03|<a href="#AZ">AZ</a>|
 |abz7|<a href="#ABZ">ABZ</a>|20|15|656|<a href="#M">M</a>|656|<a href="#H">H</a>|1000|<a href="#H">H</a>|
-|**abz8**|<a href="#ABZ">ABZ</a>|20|15|**648**|<a href="#VLS">VLS</a>|**665**|<a href="#H">H</a>|**1000**|<a href="#H">H</a>|
+|abz8|<a href="#ABZ">ABZ</a>|20|15|667|<a href="#JSPLIB">JSPLIB</a>|667|<a href="#JSPLIB">JSPLIB</a>|||
 |abz9|<a href="#ABZ">ABZ</a>|20|15|678|<a href="#KNF">KNF</a>|678|<a href="#ZSR">ZSR</a>|3.25|<a href="#AZ">AZ</a>|
-|**dmu01**|<a href="#DMU1">DMU1</a>|20|15|**2501**|<a href="#BB">BB</a>|**2563**|<a href="#H">H</a>|**332.87**|<a href="#PLC">PLC</a>|
-|**dmu02**|<a href="#DMU1">DMU1</a>|20|15|**2651**|<a href="#BB">BB</a>|**2706**|<a href="#H">H</a>|**179.24**|<a href="#PLC">PLC</a>|
+|dmu01|<a href="#DMU1">DMU1</a>|20|15|2563|<a href="#JSPLIB">JSPLIB</a>|2563|<a href="#H">H</a>|332.87|<a href="#PLC">PLC</a>|
+|dmu02|<a href="#DMU1">DMU1</a>|20|15|2706|<a href="#JSPLIB">JSPLIB</a>|2706|<a href="#H">H</a>|179.24|<a href="#PLC">PLC</a>|
 |dmu03|<a href="#DMU1">DMU1</a>|20|15|2731|<a href="#BB">BB</a>|2731|<a href="#H">H</a>|388.59|<a href="#PLC">PLC</a>|
-|**dmu04**|<a href="#DMU1">DMU1</a>|20|15|**2601**|<a href="#BB">BB</a>|**2669**|<a href="#H">H</a>|**96.54**|<a href="#PLC">PLC</a>|
+|dmu04|<a href="#DMU1">DMU1</a>|20|15|2669|<a href="#JSPLIB">JSPLIB</a>|2669|<a href="#H">H</a>|96.54|<a href="#PLC">PLC</a>|
 |dmu05|<a href="#DMU1">DMU1</a>|20|15|2749|<a href="#BB">BB</a>|2749|<a href="#H">H</a>|303|<a href="#PLC">PLC</a>|
-|**dmu06**|<a href="#DMU1">DMU1</a>|20|20|**3042**|<a href="#vH2">vH2</a>|**3244**|<a href="#PSV">PSV</a>|**10000**|<a href="#PSV">PSV</a>|
-|**dmu07**|<a href="#DMU1">DMU1</a>|20|20|**2828**|<a href="#vH2">vH2</a>|**3046**|<a href="#PSV">PSV</a>|**360.58**|<a href="#PLC">PLC</a>|
-|**dmu08**|<a href="#DMU1">DMU1</a>|20|20|**3051**|<a href="#GL">GL</a>|**3188**|<a href="#PSV">PSV</a>|**295.81**|<a href="#PLC">PLC</a>|
-|**dmu09**|<a href="#DMU1">DMU1</a>|20|20|**2956**|<a href="#GL">GL</a>|**3092**|<a href="#H">H</a>|**500**|<a href="#H">H</a>|
-|**dmu10**|<a href="#DMU1">DMU1</a>|20|20|**2858**|<a href="#GL">GL</a>|**2984**|<a href="#PSV">PSV</a>|**10000**|<a href="#PSV">PSV</a>|
-|**dmu11**|<a href="#DMU1">DMU1</a>|30|15|**3395**|<a href="#DMU">DMU</a>|**3430**|<a href="#PLC">PLC</a>|**1496.85**|<a href="#PLC">PLC</a>|
+|dmu06|<a href="#DMU1">DMU1</a>|20|20|3244|<a href="#JSPLIB">JSPLIB</a>|3244|<a href="#PSV">PSV</a>|10000|<a href="#PSV">PSV</a>|
+|dmu07|<a href="#DMU1">DMU1</a>|20|20|3046|<a href="#JSPLIB">JSPLIB</a>|3046|<a href="#PSV">PSV</a>|360.58|<a href="#PLC">PLC</a>|
+|dmu08|<a href="#DMU1">DMU1</a>|20|20|3188|<a href="#JSPLIB">JSPLIB</a>|3188|<a href="#PSV">PSV</a>|295.81|<a href="#PLC">PLC</a>|
+|dmu09|<a href="#DMU1">DMU1</a>|20|20|3092|<a href="#JSPLIB">JSPLIB</a>|3092|<a href="#H">H</a>|500|<a href="#H">H</a>|
+|dmu10|<a href="#DMU1">DMU1</a>|20|20|2984|<a href="#JSPLIB">JSPLIB</a>|2984|<a href="#PSV">PSV</a>|10000|<a href="#PSV">PSV</a>|
+|**dmu11**|<a href="#DMU1">DMU1</a>|30|15|**3402**|<a href="#JSPLIB">JSPLIB</a>|**3430**|<a href="#PLC">PLC</a>|**1496.85**|<a href="#PLC">PLC</a>|
 |**dmu12**|<a href="#DMU1">DMU1</a>|30|15|**3481**|<a href="#DMU">DMU</a>|**3492**|<a href="#SS">SS</a>|||
 |dmu13|<a href="#DMU1">DMU1</a>|30|15|3681|<a href="#DMU">DMU</a>|3681|<a href="#GR">GR</a>|622.13|<a href="#PLC">PLC</a>|
 |dmu14|<a href="#DMU1">DMU1</a>|30|15|3394|<a href="#DMU">DMU</a>|3394|<a href="#H">H</a>|3.02|<a href="#PLC">PLC</a>|
 |dmu15|<a href="#DMU1">DMU1</a>|30|15|3343|<a href="#GL">GL</a>|3343|<a href="#H">H</a>|1.77|<a href="#PLC">PLC</a>|
-|**dmu16**|<a href="#DMU1">DMU1</a>|30|20|**3734**|<a href="#GL">GL</a>|**3751**|<a href="#GR">GR</a>|||
-|**dmu17**|<a href="#DMU1">DMU1</a>|30|20|**3709**|<a href="#GL">GL</a>|**3814**|<a href="#SS">SS</a>|||
+|**dmu16**|<a href="#DMU1">DMU1</a>|30|20|**3734**|<a href="#GL">GL</a>|**3744**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu17**|<a href="#DMU1">DMU1</a>|30|20|**3733**|<a href="#JSPLIB">JSPLIB</a>|**3809**|<a href="#JSPLIB">JSPLIB</a>|||
 |dmu18|<a href="#DMU1">DMU1</a>|30|20|3844|<a href="#DMU">DMU</a>|3844|<a href="#GR">GR</a>|3787.4|<a href="#PLC">PLC</a>|
-|**dmu19**|<a href="#DMU1">DMU1</a>|30|20|**3672**|<a href="#vH2">vH2</a>|**3765**|<a href="#SS">SS</a>|||
-|**dmu20**|<a href="#DMU1">DMU1</a>|30|20|**3604**|<a href="#DMU">DMU</a>|**3710**|<a href="#PLC">PLC</a>|**701.29**|<a href="#PLC">PLC</a>|
+|**dmu19**|<a href="#DMU1">DMU1</a>|30|20|**3707**|<a href="#JSPLIB">JSPLIB</a>|**3764**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu20**|<a href="#DMU1">DMU1</a>|30|20|**3632**|<a href="#JSPLIB">JSPLIB</a>|**3696**|<a href="#JSPLIB">JSPLIB</a>|||
 |dmu21|<a href="#DMU1">DMU1</a>|40|15|4380|<a href="#DMU">DMU</a>|4380|<a href="#H">H</a>|0.69|<a href="#PLC">PLC</a>|
 |dmu22|<a href="#DMU1">DMU1</a>|40|15|4725|<a href="#DMU">DMU</a>|4725|<a href="#H">H</a>|1.48|<a href="#PLC">PLC</a>|
 |dmu23|<a href="#DMU1">DMU1</a>|40|15|4668|<a href="#DMU">DMU</a>|4668|<a href="#H">H</a>|1.3|<a href="#PLC">PLC</a>|
@@ -70,49 +75,73 @@ And, needless to say, it is only populated with the information extracted from t
 |dmu38|<a href="#DMU1">DMU1</a>|50|20|5713|<a href="#DMU">DMU</a>|5713|<a href="#H">H</a>|10.66|<a href="#PLC">PLC</a>|
 |dmu39|<a href="#DMU1">DMU1</a>|50|20|5747|<a href="#DMU">DMU</a>|5747|<a href="#H">H</a>|2.02|<a href="#PLC">PLC</a>|
 |dmu40|<a href="#DMU1">DMU1</a>|50|20|5577|<a href="#DMU">DMU</a>|5577|<a href="#H">H</a>|4.91|<a href="#PLC">PLC</a>|
-|**dmu41**|<a href="#DMU1">DMU1</a>|20|15|**3007**|<a href="#GL">GL</a>|**3248**|<a href="#PLC">PLC</a>|**417.84**|<a href="#PLC">PLC</a>|
-|**dmu42**|<a href="#DMU1">DMU1</a>|20|15|**3224**|<a href="#vH2">vH2</a>|**3390**|<a href="#PLC">PLC</a>|**448.95**|<a href="#PLC">PLC</a>|
-|**dmu43**|<a href="#DMU1">DMU1</a>|20|15|**3292**|<a href="#GL">GL</a>|**3441**|<a href="#GR">GR</a>|**399.33**|<a href="#PLC">PLC</a>|
-|**dmu44**|<a href="#DMU1">DMU1</a>|20|15|**3299**|<a href="#vH2">vH2</a>|**3475**|<a href="#SS">SS</a>|||
-|**dmu45**|<a href="#DMU1">DMU1</a>|20|15|**3039**|<a href="#vH2">vH2</a>|**3272**|<a href="#GR">GR</a>|||
-|**dmu46**|<a href="#DMU1">DMU1</a>|20|20|**3575**|<a href="#GL">GL</a>|**4035**|<a href="#GR">GR</a>|**984.86**|<a href="#PLC">PLC</a>|
-|**dmu47**|<a href="#DMU1">DMU1</a>|20|20|**3522**|<a href="#GL">GL</a>|**3939**|<a href="#GR">GR</a>|||
-|**dmu48**|<a href="#DMU1">DMU1</a>|20|20|**3447**|<a href="#GL">GL</a>|**3763**|<a href="#SS">SS</a>|||
-|**dmu49**|<a href="#DMU1">DMU1</a>|20|20|**3403**|<a href="#GL">GL</a>|**3710**|<a href="#PLC">PLC</a>|**633.84**|<a href="#PLC">PLC</a>|
-|**dmu50**|<a href="#DMU1">DMU1</a>|20|20|**3496**|<a href="#GL">GL</a>|**3729**|<a href="#PLC">PLC</a>|**609.62**|<a href="#PLC">PLC</a>|
-|**dmu51**|<a href="#DMU1">DMU1</a>|30|15|**3954**|<a href="#vH2">vH2</a>|**4156**|<a href="#SS">SS</a>|||
-|**dmu52**|<a href="#DMU1">DMU1</a>|30|15|**4094**|<a href="#vH2">vH2</a>|**4311**|<a href="#PLC">PLC</a>|**2232.6**|<a href="#PLC">PLC</a>|
-|**dmu53**|<a href="#DMU1">DMU1</a>|30|15|**4141**|<a href="#GL">GL</a>|**4390**|<a href="#SS">SS</a>|||
-|**dmu54**|<a href="#DMU1">DMU1</a>|30|15|**4202**|<a href="#GL">GL</a>|**4362**|<a href="#SS">SS</a>|||
-|**dmu55**|<a href="#DMU1">DMU1</a>|30|15|**4146**|<a href="#vH2">vH2</a>|**4270**|<a href="#SS">SS</a>|||
-|**dmu56**|<a href="#DMU1">DMU1</a>|30|20|**4554**|<a href="#GL">GL</a>|**4941**|<a href="#PLC">PLC</a>|**3825.44**|<a href="#PLC">PLC</a>|
-|**dmu57**|<a href="#DMU1">DMU1</a>|30|20|**4302**|<a href="#GL">GL</a>|**4663**|<a href="#PLC">PLC</a>|**3649.41**|<a href="#PLC">PLC</a>|
-|**dmu58**|<a href="#DMU1">DMU1</a>|30|20|**4319**|<a href="#GL">GL</a>|**4708**|<a href="#PLC">PLC</a>|**3639.68**|<a href="#PLC">PLC</a>|
-|**dmu59**|<a href="#DMU1">DMU1</a>|30|20|**4219**|<a href="#vH2">vH2</a>|**4619**|<a href="#SS">SS</a>|||
-|**dmu60**|<a href="#DMU1">DMU1</a>|30|20|**4319**|<a href="#GL">GL</a>|**4739**|<a href="#SS">SS</a>|||
-|**dmu61**|<a href="#DMU1">DMU1</a>|40|15|**4917**|<a href="#GL">GL</a>|**5172**|<a href="#SS">SS</a>|||
-|**dmu62**|<a href="#DMU1">DMU1</a>|40|15|**5041**|<a href="#vH2">vH2</a>|**5251**|<a href="#SS">SS</a>|||
-|**dmu63**|<a href="#DMU1">DMU1</a>|40|15|**5111**|<a href="#GL">GL</a>|**5323**|<a href="#SS">SS</a>|||
-|**dmu64**|<a href="#DMU1">DMU1</a>|40|15|**5130**|<a href="#DMU">DMU</a>|**5240**|<a href="#SS">SS</a>|||
-|**dmu65**|<a href="#DMU1">DMU1</a>|40|15|**5107**|<a href="#vH2">vH2</a>|**5190**|<a href="#SS">SS</a>|||
-|**dmu66**|<a href="#DMU1">DMU1</a>|40|20|**5397**|<a href="#vH2">vH2</a>|**5717**|<a href="#PLC">PLC</a>|**9543.86**|<a href="#PLC">PLC</a>|
-|**dmu67**|<a href="#DMU1">DMU1</a>|40|20|**5589**|<a href="#GL">GL</a>|**5779**|<a href="#SS">SS</a>|||
-|**dmu68**|<a href="#DMU1">DMU1</a>|40|20|**5426**|<a href="#GL">GL</a>|**5765**|<a href="#SS">SS</a>|||
-|**dmu69**|<a href="#DMU1">DMU1</a>|40|20|**5423**|<a href="#GL">GL</a>|**5709**|<a href="#PLC">PLC</a>|**8107.63**|<a href="#PLC">PLC</a>|
-|**dmu70**|<a href="#DMU1">DMU1</a>|40|20|**5501**|<a href="#GL">GL</a>|**5889**|<a href="#SS">SS</a>|||
-|**dmu71**|<a href="#DMU1">DMU1</a>|50|15|**6080**|<a href="#GL">GL</a>|**6223**|<a href="#PLC">PLC</a>|**9835.11**|<a href="#PLC">PLC</a>|
-|**dmu72**|<a href="#DMU1">DMU1</a>|50|15|**6395**|<a href="#GL">GL</a>|**6463**|<a href="#SS">SS</a>|||
-|**dmu73**|<a href="#DMU1">DMU1</a>|50|15|**6001**|<a href="#GL">GL</a>|**6153**|<a href="#SS">SS</a>|||
-|**dmu74**|<a href="#DMU1">DMU1</a>|50|15|**6123**|<a href="#GL">GL</a>|**6196**|<a href="#SS">SS</a>|||
-|**dmu75**|<a href="#DMU1">DMU1</a>|50|15|**6029**|<a href="#GL">GL</a>|**6189**|<a href="#SS">SS</a>|||
-|**dmu76**|<a href="#DMU1">DMU1</a>|50|20|**6342**|<a href="#GL">GL</a>|**6807**|<a href="#SS">SS</a>|||
-|**dmu77**|<a href="#DMU1">DMU1</a>|50|20|**6499**|<a href="#GL">GL</a>|**6792**|<a href="#SS">SS</a>|||
-|**dmu78**|<a href="#DMU1">DMU1</a>|50|20|**6586**|<a href="#GL">GL</a>|**6770**|<a href="#PLC">PLC</a>|**10346.61**|<a href="#PLC">PLC</a>|
-|**dmu79**|<a href="#DMU1">DMU1</a>|50|20|**6650**|<a href="#GL">GL</a>|**6952**|<a href="#SS">SS</a>|||
-|**dmu80**|<a href="#DMU1">DMU1</a>|50|20|**6459**|<a href="#GL">GL</a>|**6673**|<a href="#SS">SS</a>|||
+|**dmu41**|<a href="#DMU1">DMU1</a>|20|15|**3176**|<a href="#JSPLIB">JSPLIB</a>|**3248**|<a href="#PLC">PLC</a>|**417.84**|<a href="#PLC">PLC</a>|
+|**dmu42**|<a href="#DMU1">DMU1</a>|20|15|**3339**|<a href="#JSPLIB">JSPLIB</a>|**3390**|<a href="#PLC">PLC</a>|**448.95**|<a href="#PLC">PLC</a>|
+|dmu43|<a href="#DMU1">DMU1</a>|20|15|3441|<a href="#JSPLIB">JSPLIB</a>|3441|<a href="#GR">GR</a>|399.33|<a href="#PLC">PLC</a>|
+|**dmu44**|<a href="#DMU1">DMU1</a>|20|15|**3414**|<a href="#JSPLIB">JSPLIB</a>|**3475**|<a href="#SS">SS</a>|||
+|**dmu45**|<a href="#DMU1">DMU1</a>|20|15|**3217**|<a href="#JSPLIB">JSPLIB</a>|**3266**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu46**|<a href="#DMU1">DMU1</a>|20|20|**3780**|<a href="#JSPLIB">JSPLIB</a>|**4035**|<a href="#GR">GR</a>|**984.86**|<a href="#PLC">PLC</a>|
+|**dmu47**|<a href="#DMU1">DMU1</a>|20|20|**3714**|<a href="#JSPLIB">JSPLIB</a>|**3939**|<a href="#GR">GR</a>|||
+|**dmu48**|<a href="#DMU1">DMU1</a>|20|20|**3628**|<a href="#JSPLIB">JSPLIB</a>|**3763**|<a href="#SS">SS</a>|||
+|**dmu49**|<a href="#DMU1">DMU1</a>|20|20|**3543**|<a href="#JSPLIB">JSPLIB</a>|**3706**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu50**|<a href="#DMU1">DMU1</a>|20|20|**3618**|<a href="#JSPLIB">JSPLIB</a>|**3729**|<a href="#PLC">PLC</a>|**609.62**|<a href="#PLC">PLC</a>|
+|**dmu51**|<a href="#DMU1">DMU1</a>|30|15|**4070**|<a href="#JSPLIB">JSPLIB</a>|**4151**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu52**|<a href="#DMU1">DMU1</a>|30|15|**4203**|<a href="#JSPLIB">JSPLIB</a>|**4297**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu53**|<a href="#DMU1">DMU1</a>|30|15|**4248**|<a href="#JSPLIB">JSPLIB</a>|**4378**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu54**|<a href="#DMU1">DMU1</a>|30|15|**4277**|<a href="#JSPLIB">JSPLIB</a>|**4360**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu55**|<a href="#DMU1">DMU1</a>|30|15|**4191**|<a href="#JSPLIB">JSPLIB</a>|**4258**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu56**|<a href="#DMU1">DMU1</a>|30|20|**4755**|<a href="#JSPLIB">JSPLIB</a>|**4934**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu57**|<a href="#DMU1">DMU1</a>|30|20|**4462**|<a href="#JSPLIB">JSPLIB</a>|**4643**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu58**|<a href="#DMU1">DMU1</a>|30|20|**4484**|<a href="#JSPLIB">JSPLIB</a>|**4701**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu59**|<a href="#DMU1">DMU1</a>|30|20|**4366**|<a href="#JSPLIB">JSPLIB</a>|**4607**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu60**|<a href="#DMU1">DMU1</a>|30|20|**4468**|<a href="#JSPLIB">JSPLIB</a>|**4721**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu61**|<a href="#DMU1">DMU1</a>|40|15|**5038**|<a href="#JSPLIB">JSPLIB</a>|**5159**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu62**|<a href="#DMU1">DMU1</a>|40|15|**5176**|<a href="#JSPLIB">JSPLIB</a>|**5244**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu63**|<a href="#DMU1">DMU1</a>|40|15|**5245**|<a href="#JSPLIB">JSPLIB</a>|**5296**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu64**|<a href="#DMU1">DMU1</a>|40|15|**5155**|<a href="#JSPLIB">JSPLIB</a>|**5225**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu65**|<a href="#DMU1">DMU1</a>|40|15|**5122**|<a href="#JSPLIB">JSPLIB</a>|**5158**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu66**|<a href="#DMU1">DMU1</a>|40|20|**5526**|<a href="#JSPLIB">JSPLIB</a>|**5683**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu67**|<a href="#DMU1">DMU1</a>|40|20|**5661**|<a href="#JSPLIB">JSPLIB</a>|**5768**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu68**|<a href="#DMU1">DMU1</a>|40|20|**5513**|<a href="#JSPLIB">JSPLIB</a>|**5733**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu69**|<a href="#DMU1">DMU1</a>|40|20|**5511**|<a href="#JSPLIB">JSPLIB</a>|**5682**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu70**|<a href="#DMU1">DMU1</a>|40|20|**5633**|<a href="#JSPLIB">JSPLIB</a>|**5855**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu71**|<a href="#DMU1">DMU1</a>|50|15|**6129**|<a href="#JSPLIB">JSPLIB</a>|**6201**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu72**|<a href="#DMU1">DMU1</a>|50|15|**6434**|<a href="#JSPLIB">JSPLIB</a>|**6446**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu73**|<a href="#DMU1">DMU1</a>|50|15|**6107**|<a href="#JSPLIB">JSPLIB</a>|**6121**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu74**|<a href="#DMU1">DMU1</a>|50|15|**6168**|<a href="#JSPLIB">JSPLIB</a>|**6196**|<a href="#SS">SS</a>|||
+|**dmu75**|<a href="#DMU1">DMU1</a>|50|15|**6123**|<a href="#JSPLIB">JSPLIB</a>|**6162**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu76**|<a href="#DMU1">DMU1</a>|50|20|**6479**|<a href="#JSPLIB">JSPLIB</a>|**6703**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu77**|<a href="#DMU1">DMU1</a>|50|20|**6520**|<a href="#JSPLIB">JSPLIB</a>|**6723**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu78**|<a href="#DMU1">DMU1</a>|50|20|**6643**|<a href="#JSPLIB">JSPLIB</a>|**6723**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu79**|<a href="#DMU1">DMU1</a>|50|20|**6720**|<a href="#JSPLIB">JSPLIB</a>|**6876**|<a href="#JSPLIB">JSPLIB</a>|||
+|**dmu80**|<a href="#DMU1">DMU1</a>|50|20|**6460**|<a href="#JSPLIB">JSPLIB</a>|**6621**|<a href="#JSPLIB">JSPLIB</a>|||
 |ft06|<a href="#FT">FT</a>|6|6|55|<a href="#FTM">FTM</a>|55|<a href="#CP">CP</a>|0|<a href="#AZ">AZ</a>|
 |ft10|<a href="#FT">FT</a>|10|10|930|<a href="#CP">CP</a>|930|<a href="#CP">CP</a>|0.06|<a href="#AZ">AZ</a>|
 |ft20|<a href="#FT">FT</a>|20|5|1165|<a href="#MF">MF</a>|1165|<a href="#CP">CP</a>|0.18|<a href="#PLC">PLC</a>|
+|ko01|<a href="#DCT">DCT</a>|2162|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko02|<a href="#DCT">DCT</a>|2192|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko03|<a href="#DCT">DCT</a>|2169|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko04|<a href="#DCT">DCT</a>|20685|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko05|<a href="#DCT">DCT</a>|20870|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko06|<a href="#DCT">DCT</a>|20767|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko07|<a href="#DCT">DCT</a>|2882|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko08|<a href="#DCT">DCT</a>|2863|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko09|<a href="#DCT">DCT</a>|2897|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko10|<a href="#DCT">DCT</a>|21280|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko11|<a href="#DCT">DCT</a>|21349|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko12|<a href="#DCT">DCT</a>|21338|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko13|<a href="#DCT">DCT</a>|103|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko14|<a href="#DCT">DCT</a>|103|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko15|<a href="#DCT">DCT</a>|103|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko16|<a href="#DCT">DCT</a>|109|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko17|<a href="#DCT">DCT</a>|114|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko18|<a href="#DCT">DCT</a>|109|100|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko19|<a href="#DCT">DCT</a>|1002|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko20|<a href="#DCT">DCT</a>|1002|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko21|<a href="#DCT">DCT</a>|1002|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko22|<a href="#DCT">DCT</a>|1002|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko23|<a href="#DCT">DCT</a>|1002|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
+|ko24|<a href="#DCT">DCT</a>|1003|1000|600000|<a href="#SL">SL</a>|600000|<a href="#SL">SL</a>|||
 |la01|<a href="#L">L</a>|10|5|666|<a href="#ABZ">ABZ</a>|666|<a href="#AC">AC</a>|0|<a href="#AZ">AZ</a>|
 |la02|<a href="#L">L</a>|10|5|655|<a href="#ABZ">ABZ</a>|655|<a href="#AC">AC</a>|0.015|<a href="#AZ">AZ</a>|
 |la03|<a href="#L">L</a>|10|5|597|<a href="#AC">AC</a>|597|<a href="#AC">AC</a>|0.016|<a href="#AZ">AZ</a>|
@@ -153,6 +182,116 @@ And, needless to say, it is only populated with the information extracted from t
 |la38|<a href="#L">L</a>|15|15|1196|<a href="#VAL">VAL</a>|1196|<a href="#NS">NS</a>|1.25|<a href="#AZ">AZ</a>|
 |la39|<a href="#L">L</a>|15|15|1233|<a href="#AC">AC</a>|1233|<a href="#AC">AC</a>|0.5|<a href="#AZ">AZ</a>|
 |la40|<a href="#L">L</a>|15|15|1222|<a href="#AC">AC</a>|1222|<a href="#AC">AC</a>|384.8|<a href="#PLC">PLC</a>|
+|lta01|<a href="#DCT">DCT</a>|10|10|8219|<a href="#JSPLIB">JSPLIB</a>|8219|<a href="#JSPLIB">JSPLIB</a>|||
+|lta02|<a href="#DCT">DCT</a>|10|10|7416|<a href="#JSPLIB">JSPLIB</a>|7416|<a href="#JSPLIB">JSPLIB</a>|||
+|lta03|<a href="#DCT">DCT</a>|10|10|8094|<a href="#JSPLIB">JSPLIB</a>|8094|<a href="#JSPLIB">JSPLIB</a>|||
+|lta04|<a href="#DCT">DCT</a>|10|10|8657|<a href="#JSPLIB">JSPLIB</a>|8657|<a href="#JSPLIB">JSPLIB</a>|||
+|lta05|<a href="#DCT">DCT</a>|10|10|7936|<a href="#JSPLIB">JSPLIB</a>|7936|<a href="#JSPLIB">JSPLIB</a>|||
+|lta06|<a href="#DCT">DCT</a>|10|10|8509|<a href="#JSPLIB">JSPLIB</a>|8509|<a href="#JSPLIB">JSPLIB</a>|||
+|lta07|<a href="#DCT">DCT</a>|10|10|8299|<a href="#JSPLIB">JSPLIB</a>|8299|<a href="#JSPLIB">JSPLIB</a>|||
+|lta08|<a href="#DCT">DCT</a>|10|10|7788|<a href="#JSPLIB">JSPLIB</a>|7788|<a href="#JSPLIB">JSPLIB</a>|||
+|lta09|<a href="#DCT">DCT</a>|10|10|8300|<a href="#JSPLIB">JSPLIB</a>|8300|<a href="#JSPLIB">JSPLIB</a>|||
+|lta10|<a href="#DCT">DCT</a>|10|10|8481|<a href="#JSPLIB">JSPLIB</a>|8481|<a href="#JSPLIB">JSPLIB</a>|||
+|lta11|<a href="#DCT">DCT</a>|10|100|56609|<a href="#JSPLIB">JSPLIB</a>|56609|<a href="#JSPLIB">JSPLIB</a>|||
+|lta12|<a href="#DCT">DCT</a>|10|100|52330|<a href="#JSPLIB">JSPLIB</a>|52330|<a href="#JSPLIB">JSPLIB</a>|||
+|lta13|<a href="#DCT">DCT</a>|10|100|56412|<a href="#SL">SL</a>|56412|<a href="#JSPLIB">JSPLIB</a>|||
+|lta14|<a href="#DCT">DCT</a>|10|100|54889|<a href="#JSPLIB">JSPLIB</a>|54889|<a href="#JSPLIB">JSPLIB</a>|||
+|lta15|<a href="#DCT">DCT</a>|10|100|54603|<a href="#JSPLIB">JSPLIB</a>|54603|<a href="#JSPLIB">JSPLIB</a>|||
+|lta16|<a href="#DCT">DCT</a>|10|100|53723|<a href="#JSPLIB">JSPLIB</a>|53723|<a href="#JSPLIB">JSPLIB</a>|||
+|lta17|<a href="#DCT">DCT</a>|10|100|55456|<a href="#SL">SL</a>|55456|<a href="#JSPLIB">JSPLIB</a>|||
+|lta18|<a href="#DCT">DCT</a>|10|100|56466|<a href="#SL">SL</a>|56466|<a href="#JSPLIB">JSPLIB</a>|||
+|lta19|<a href="#DCT">DCT</a>|10|100|55096|<a href="#JSPLIB">JSPLIB</a>|55096|<a href="#JSPLIB">JSPLIB</a>|||
+|lta20|<a href="#DCT">DCT</a>|10|100|56661|<a href="#SL">SL</a>|56661|<a href="#JSPLIB">JSPLIB</a>|||
+|lta21|<a href="#DCT">DCT</a>|10|1000|515370|<a href="#SL">SL</a>|515370|<a href="#JSPLIB">JSPLIB</a>|||
+|lta22|<a href="#DCT">DCT</a>|10|1000|513525|<a href="#SL">SL</a>|513525|<a href="#JSPLIB">JSPLIB</a>|||
+|lta23|<a href="#DCT">DCT</a>|10|1000|508161|<a href="#JSPLIB">JSPLIB</a>|508161|<a href="#JSPLIB">JSPLIB</a>|||
+|lta24|<a href="#DCT">DCT</a>|10|1000|513814|<a href="#SL">SL</a>|513814|<a href="#JSPLIB">JSPLIB</a>|||
+|lta25|<a href="#DCT">DCT</a>|10|1000|517020|<a href="#SL">SL</a>|517020|<a href="#JSPLIB">JSPLIB</a>|||
+|lta26|<a href="#DCT">DCT</a>|10|1000|517777|<a href="#JSPLIB">JSPLIB</a>|517777|<a href="#JSPLIB">JSPLIB</a>|||
+|lta27|<a href="#DCT">DCT</a>|10|1000|514921|<a href="#SL">SL</a>|514921|<a href="#JSPLIB">JSPLIB</a>|||
+|lta28|<a href="#DCT">DCT</a>|10|1000|522277|<a href="#SL">SL</a>|522277|<a href="#JSPLIB">JSPLIB</a>|||
+|lta29|<a href="#DCT">DCT</a>|10|1000|511213|<a href="#JSPLIB">JSPLIB</a>|511213|<a href="#JSPLIB">JSPLIB</a>|||
+|lta30|<a href="#DCT">DCT</a>|10|1000|509855|<a href="#SL">SL</a>|509855|<a href="#JSPLIB">JSPLIB</a>|||
+|lta31|<a href="#DCT">DCT</a>|100|10|54951|<a href="#SL">SL</a>|54951|<a href="#JSPLIB">JSPLIB</a>|||
+|lta32|<a href="#DCT">DCT</a>|100|10|57160|<a href="#SL">SL</a>|57160|<a href="#JSPLIB">JSPLIB</a>|||
+|lta33|<a href="#DCT">DCT</a>|100|10|54166|<a href="#SL">SL</a>|54166|<a href="#JSPLIB">JSPLIB</a>|||
+|lta34|<a href="#DCT">DCT</a>|100|10|54371|<a href="#SL">SL</a>|54371|<a href="#JSPLIB">JSPLIB</a>|||
+|lta35|<a href="#DCT">DCT</a>|100|10|56142|<a href="#SL">SL</a>|56142|<a href="#JSPLIB">JSPLIB</a>|||
+|lta36|<a href="#DCT">DCT</a>|100|10|52447|<a href="#SL">SL</a>|52447|<a href="#JSPLIB">JSPLIB</a>|||
+|lta37|<a href="#DCT">DCT</a>|100|10|54051|<a href="#SL">SL</a>|54051|<a href="#JSPLIB">JSPLIB</a>|||
+|lta38|<a href="#DCT">DCT</a>|100|10|55624|<a href="#SL">SL</a>|55624|<a href="#JSPLIB">JSPLIB</a>|||
+|lta39|<a href="#DCT">DCT</a>|100|10|54210|<a href="#SL">SL</a>|54210|<a href="#JSPLIB">JSPLIB</a>|||
+|lta40|<a href="#DCT">DCT</a>|100|10|55464|<a href="#SL">SL</a>|55464|<a href="#SL">SL</a>|||
+|**lta41**|<a href="#DCT">DCT</a>|100|100|**62843**|<a href="#JSPLIB">JSPLIB</a>|**75452**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta42**|<a href="#DCT">DCT</a>|100|100|**62814**|<a href="#JSPLIB">JSPLIB</a>|**75046**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta43**|<a href="#DCT">DCT</a>|100|100|**61533**|<a href="#JSPLIB">JSPLIB</a>|**74756**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta44**|<a href="#DCT">DCT</a>|100|100|**64742**|<a href="#JSPLIB">JSPLIB</a>|**76284**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta45**|<a href="#DCT">DCT</a>|100|100|**61766**|<a href="#JSPLIB">JSPLIB</a>|**75852**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta46**|<a href="#DCT">DCT</a>|100|100|**61360**|<a href="#JSPLIB">JSPLIB</a>|**75771**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta47**|<a href="#DCT">DCT</a>|100|100|**64040**|<a href="#JSPLIB">JSPLIB</a>|**75572**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta48**|<a href="#DCT">DCT</a>|100|100|**63224**|<a href="#JSPLIB">JSPLIB</a>|**75884**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta49**|<a href="#DCT">DCT</a>|100|100|**62631**|<a href="#JSPLIB">JSPLIB</a>|**76755**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta50**|<a href="#DCT">DCT</a>|100|100|**64866**|<a href="#JSPLIB">JSPLIB</a>|**75391**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta51**|<a href="#DCT">DCT</a>|100|1000|**522298**|<a href="#SL">SL</a>|**524102**|<a href="#JSPLIB">JSPLIB</a>|||
+|lta52|<a href="#DCT">DCT</a>|100|1000|530375|<a href="#SL">SL</a>|530375|<a href="#JSPLIB">JSPLIB</a>|||
+|lta53|<a href="#DCT">DCT</a>|100|1000|530560|<a href="#SL">SL</a>|530560|<a href="#JSPLIB">JSPLIB</a>|||
+|lta54|<a href="#DCT">DCT</a>|100|1000|527101|<a href="#SL">SL</a>|527101|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta55**|<a href="#DCT">DCT</a>|100|1000|**517728**|<a href="#SL">SL</a>|**523695**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta56**|<a href="#DCT">DCT</a>|100|1000|**522907**|<a href="#SL">SL</a>|**523416**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta57**|<a href="#DCT">DCT</a>|100|1000|**522537**|<a href="#SL">SL</a>|**524619**|<a href="#JSPLIB">JSPLIB</a>|||
+|lta58|<a href="#DCT">DCT</a>|100|1000|526428|<a href="#SL">SL</a>|526428|<a href="#JSPLIB">JSPLIB</a>|||
+|lta59|<a href="#DCT">DCT</a>|100|1000|528097|<a href="#SL">SL</a>|528097|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta60**|<a href="#DCT">DCT</a>|100|1000|**521766**|<a href="#SL">SL</a>|**524065**|<a href="#JSPLIB">JSPLIB</a>|||
+|lta61|<a href="#DCT">DCT</a>|1000|10|515334|<a href="#SL">SL</a>|515334|<a href="#SL">SL</a>|||
+|lta62|<a href="#DCT">DCT</a>|1000|10|509226|<a href="#SL">SL</a>|509226|<a href="#SL">SL</a>|||
+|lta63|<a href="#DCT">DCT</a>|1000|10|517493|<a href="#SL">SL</a>|517493|<a href="#SL">SL</a>|||
+|lta64|<a href="#DCT">DCT</a>|1000|10|519369|<a href="#SL">SL</a>|519369|<a href="#SL">SL</a>|||
+|lta65|<a href="#DCT">DCT</a>|1000|10|513881|<a href="#SL">SL</a>|513881|<a href="#SL">SL</a>|||
+|lta66|<a href="#DCT">DCT</a>|1000|10|511932|<a href="#SL">SL</a>|511932|<a href="#SL">SL</a>|||
+|lta67|<a href="#DCT">DCT</a>|1000|10|523900|<a href="#SL">SL</a>|523900|<a href="#SL">SL</a>|||
+|lta68|<a href="#DCT">DCT</a>|1000|10|513101|<a href="#SL">SL</a>|513101|<a href="#SL">SL</a>|||
+|lta69|<a href="#DCT">DCT</a>|1000|10|508701|<a href="#SL">SL</a>|508701|<a href="#SL">SL</a>|||
+|lta70|<a href="#DCT">DCT</a>|1000|10|521360|<a href="#SL">SL</a>|521360|<a href="#SL">SL</a>|||
+|lta71|<a href="#DCT">DCT</a>|1000|100|525343|<a href="#SL">SL</a>|525343|<a href="#JSPLIB">JSPLIB</a>|||
+|lta72|<a href="#DCT">DCT</a>|1000|100|528088|<a href="#SL">SL</a>|528088|<a href="#JSPLIB">JSPLIB</a>|||
+|lta73|<a href="#DCT">DCT</a>|1000|100|522793|<a href="#SL">SL</a>|522793|<a href="#JSPLIB">JSPLIB</a>|||
+|lta74|<a href="#DCT">DCT</a>|1000|100|524271|<a href="#SL">SL</a>|524271|<a href="#JSPLIB">JSPLIB</a>|||
+|lta75|<a href="#DCT">DCT</a>|1000|100|531216|<a href="#SL">SL</a>|531216|<a href="#JSPLIB">JSPLIB</a>|||
+|lta76|<a href="#DCT">DCT</a>|1000|100|518763|<a href="#SL">SL</a>|518763|<a href="#JSPLIB">JSPLIB</a>|||
+|lta77|<a href="#DCT">DCT</a>|1000|100|527093|<a href="#SL">SL</a>|527093|<a href="#JSPLIB">JSPLIB</a>|||
+|lta78|<a href="#DCT">DCT</a>|1000|100|519524|<a href="#SL">SL</a>|519524|<a href="#JSPLIB">JSPLIB</a>|||
+|lta79|<a href="#DCT">DCT</a>|1000|100|520889|<a href="#SL">SL</a>|520889|<a href="#JSPLIB">JSPLIB</a>|||
+|lta80|<a href="#DCT">DCT</a>|1000|100|529112|<a href="#SL">SL</a>|529112|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta81**|<a href="#DCT">DCT</a>|1000|1000|**549392**|<a href="#JSPLIB">JSPLIB</a>|**763533**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta82**|<a href="#DCT">DCT</a>|1000|1000|**549043**|<a href="#JSPLIB">JSPLIB</a>|**762299**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta83**|<a href="#DCT">DCT</a>|1000|1000|**552580**|<a href="#JSPLIB">JSPLIB</a>|**763849**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta84**|<a href="#DCT">DCT</a>|1000|1000|**547670**|<a href="#JSPLIB">JSPLIB</a>|**762343**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta85**|<a href="#DCT">DCT</a>|1000|1000|**545193**|<a href="#JSPLIB">JSPLIB</a>|**763184**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta86**|<a href="#DCT">DCT</a>|1000|1000|**547286**|<a href="#JSPLIB">JSPLIB</a>|**762309**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta87**|<a href="#DCT">DCT</a>|1000|1000|**545877**|<a href="#JSPLIB">JSPLIB</a>|**762367**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta88**|<a href="#DCT">DCT</a>|1000|1000|**549220**|<a href="#JSPLIB">JSPLIB</a>|**763555**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta89**|<a href="#DCT">DCT</a>|1000|1000|**543559**|<a href="#JSPLIB">JSPLIB</a>|**761937**|<a href="#JSPLIB">JSPLIB</a>|||
+|**lta90**|<a href="#DCT">DCT</a>|1000|1000|**549075**|<a href="#JSPLIB">JSPLIB</a>|**761671**|<a href="#JSPLIB">JSPLIB</a>|||
+|mt00|<a href="#BEL">BEL</a>|792|48|766329|<a href="#SL">SL</a>|766329|<a href="#SL">SL</a>|||
+|mt01|<a href="#BEL">BEL</a>|627|52|428900|<a href="#SL">SL</a>|428900|<a href="#SL">SL</a>|||
+|mt02|<a href="#BEL">BEL</a>|660|59|270437|<a href="#SL">SL</a>|270437|<a href="#SL">SL</a>|||
+|mt03|<a href="#BEL">BEL</a>|691|52|670943|<a href="#SL">SL</a>|670943|<a href="#SL">SL</a>|||
+|mt04|<a href="#BEL">BEL</a>|952|63|408633|<a href="#SL">SL</a>|408633|<a href="#SL">SL</a>|||
+|mt05|<a href="#BEL">BEL</a>|929|59|620171|<a href="#SL">SL</a>|620171|<a href="#SL">SL</a>|||
+|mt06|<a href="#BEL">BEL</a>|678|57|502510|<a href="#SL">SL</a>|502510|<a href="#SL">SL</a>|||
+|mt07|<a href="#BEL">BEL</a>|968|55|750360|<a href="#SL">SL</a>|750360|<a href="#SL">SL</a>|||
+|mt08|<a href="#BEL">BEL</a>|822|65|484451|<a href="#SL">SL</a>|484451|<a href="#SL">SL</a>|||
+|mt09|<a href="#BEL">BEL</a>|651|53|534811|<a href="#SL">SL</a>|534811|<a href="#SL">SL</a>|||
+|mt10|<a href="#BEL">BEL</a>|733|61|468304|<a href="#SL">SL</a>|468304|<a href="#SL">SL</a>|||
+|mt11|<a href="#BEL">BEL</a>|761|66|509503|<a href="#SL">SL</a>|509503|<a href="#SL">SL</a>|||
+|mt12|<a href="#BEL">BEL</a>|897|64|388715|<a href="#SL">SL</a>|388715|<a href="#SL">SL</a>|||
+|mt13|<a href="#BEL">BEL</a>|836|54|420576|<a href="#SL">SL</a>|420576|<a href="#SL">SL</a>|||
+|mt14|<a href="#BEL">BEL</a>|935|57|1115063|<a href="#SL">SL</a>|1115063|<a href="#SL">SL</a>|||
+|mt15|<a href="#BEL">BEL</a>|818|48|610946|<a href="#SL">SL</a>|610946|<a href="#SL">SL</a>|||
+|mt16|<a href="#BEL">BEL</a>|855|59|575843|<a href="#SL">SL</a>|575843|<a href="#SL">SL</a>|||
+|mt17|<a href="#BEL">BEL</a>|662|47|520426|<a href="#SL">SL</a>|520426|<a href="#SL">SL</a>|||
+|mt18|<a href="#BEL">BEL</a>|677|50|347889|<a href="#SL">SL</a>|347889|<a href="#SL">SL</a>|||
+|mt19|<a href="#BEL">BEL</a>|806|69|529239|<a href="#SL">SL</a>|529239|<a href="#SL">SL</a>|||
 |orb01|<a href="#AC">AC</a>|10|10|1059|<a href="#AC">AC</a>|1059|<a href="#AC">AC</a>|0.06|<a href="#AZ">AZ</a>|
 |orb02|<a href="#AC">AC</a>|10|10|888|<a href="#AC">AC</a>|888|<a href="#AC">AC</a>|0.06|<a href="#AZ">AZ</a>|
 |orb03|<a href="#AC">AC</a>|10|10|1005|<a href="#AC">AC</a>|1005|<a href="#AC">AC</a>|0.15|<a href="#AZ">AZ</a>|
@@ -168,13 +307,13 @@ And, needless to say, it is only populated with the information extracted from t
 |swv03|<a href="#SWV">SWV</a>|20|10|1398|<a href="#BB">BB</a>|1398|<a href="#H">H</a>|613|<a href="#PLC">PLC</a>|
 |swv04|<a href="#SWV">SWV</a>|20|10|1464|<a href="#VLS">VLS</a>|1464|<a href="#VLS2">VLS2</a>|30000|<a href="#VLS2">VLS2</a>|
 |swv05|<a href="#SWV">SWV</a>|20|10|1424|<a href="#M">M</a>|1424|<a href="#H">H</a>|1000|<a href="#H">H</a>|
-|**swv06**|<a href="#SWV">SWV</a>|20|15|**1630**|<a href="#VLS">VLS</a>|**1671**|<a href="#PLC">PLC</a>, <a href="#VLS2">VLS2</a>|**385.73**|<a href="#PLC">PLC</a>|
-|**swv07**|<a href="#SWV">SWV</a>|20|15|**1513**|<a href="#VLS">VLS</a>|**1594**|<a href="#GR">GR</a>|||
-|**swv08**|<a href="#SWV">SWV</a>|20|15|**1671**|<a href="#VLS">VLS</a>|**1752**|<a href="#PLC">PLC</a>, <a href="#VLS2">VLS2</a>|**503**|<a href="#PLC">PLC</a>|
-|**swv09**|<a href="#SWV">SWV</a>|20|15|**1633**|<a href="#VLS">VLS</a>|**1655**|<a href="#PLC">PLC</a>, <a href="#VLS2">VLS2</a>|**521.91**|<a href="#PLC">PLC</a>|
-|**swv10**|<a href="#SWV">SWV</a>|20|15|**1663**|<a href="#VLS">VLS</a>|**1743**|<a href="#GR">GR</a>|**441.4**|<a href="#PLC">PLC</a>|
+|swv06|<a href="#SWV">SWV</a>|20|15|1667|<a href="#JSPLIB">JSPLIB</a>|1667|<a href="#JSPLIB">JSPLIB</a>|||
+|**swv07**|<a href="#SWV">SWV</a>|20|15|**1541**|<a href="#JSPLIB">JSPLIB</a>|**1592**|<a href="#JSPLIB">JSPLIB</a>|||
+|**swv08**|<a href="#SWV">SWV</a>|20|15|**1694**|<a href="#JSPLIB">JSPLIB</a>|**1751**|<a href="#JSPLIB">JSPLIB</a>|||
+|swv09|<a href="#SWV">SWV</a>|20|15|1655|<a href="#JSPLIB">JSPLIB</a>|1655|<a href="#PLC">PLC</a>, <a href="#VLS2">VLS2</a>|521.91|<a href="#PLC">PLC</a>|
+|**swv10**|<a href="#SWV">SWV</a>|20|15|**1692**|<a href="#JSPLIB">JSPLIB</a>|**1743**|<a href="#GR">GR</a>|**441.4**|<a href="#PLC">PLC</a>|
 |swv11|<a href="#SWV">SWV</a>|50|10|2983|<a href="#V1">V1</a>|2983|<a href="#NS2">NS2</a>|940.68|<a href="#PLC">PLC</a>|
-|**swv12**|<a href="#SWV">SWV</a>|50|10|**2972**|<a href="#V1">V1</a>|**2977**|<a href="#PLC">PLC</a>|**6097.35**|<a href="#PLC">PLC</a>|
+|swv12|<a href="#SWV">SWV</a>|50|10|2972|<a href="#V1">V1</a>|2972|<a href="#JSPLIB">JSPLIB</a>|||
 |swv13|<a href="#SWV">SWV</a>|50|10|3104|<a href="#V1">V1</a>|3104|<a href="#H">H</a>|1000|<a href="#H">H</a>|
 |swv14|<a href="#SWV">SWV</a>|50|10|2968|<a href="#BV">BV</a>|2968|<a href="#H">H</a>|422.81|<a href="#PLC">PLC</a>|
 |swv15|<a href="#SWV">SWV</a>|50|10|2885|<a href="#V1">V1</a>|2885|<a href="#PLC">PLC</a>|6000.57|<a href="#PLC">PLC</a>|
@@ -200,39 +339,39 @@ And, needless to say, it is only populated with the information extracted from t
 |ta15|<a href="#T">T</a>|20|15|1339|<a href="#VLS">VLS</a>|1339|<a href="#PSV">PSV</a>|173.45|<a href="#PLC">PLC</a>|
 |ta16|<a href="#T">T</a>|20|15|1360|<a href="#VLS">VLS</a>|1360|<a href="#H">H</a>|63.41|<a href="#PLC">PLC</a>|
 |ta17|<a href="#T">T</a>|20|15|1462|<a href="#S">S</a>|1462|<a href="#H">H</a>|1000|<a href="#H">H</a>|
-|**ta18**|<a href="#T">T</a>|20|15|**1377**|<a href="#VLS">VLS</a>|**1396**|<a href="#H">H</a>|**91.13**|<a href="#PLC">PLC</a>|
+|ta18|<a href="#T">T</a>|20|15|1396|<a href="#JSPLIB">JSPLIB</a>|1396|<a href="#H">H</a>|91.13|<a href="#PLC">PLC</a>|
 |ta19|<a href="#T">T</a>|20|15|1332|<a href="#VLS">VLS</a>|1332|<a href="#PSV">PSV</a>|145.42|<a href="#PLC">PLC</a>|
 |ta20|<a href="#T">T</a>|20|15|1348|<a href="#VLS">VLS</a>|1348|<a href="#PSV">PSV</a>|216.72|<a href="#PLC">PLC</a>|
 |ta21|<a href="#T">T</a>|20|20|1642|<a href="#VLS">VLS</a>|1642|<a href="#BFW">BFW</a>|3600|<a href="#BFW">BFW</a>|
-|**ta22**|<a href="#T">T</a>|20|20|**1561**|<a href="#VLS">VLS</a>|**1600**|<a href="#H">H</a>|**228.9**|<a href="#PLC">PLC</a>|
-|**ta23**|<a href="#T">T</a>|20|20|**1518**|<a href="#VLS">VLS</a>|**1557**|<a href="#H">H</a>|**359.79**|<a href="#PLC">PLC</a>|
+|ta22|<a href="#T">T</a>|20|20|1600|<a href="#JSPLIB">JSPLIB</a>|1600|<a href="#H">H</a>|228.9|<a href="#PLC">PLC</a>|
+|ta23|<a href="#T">T</a>|20|20|1557|<a href="#JSPLIB">JSPLIB</a>|1557|<a href="#H">H</a>|359.79|<a href="#PLC">PLC</a>|
 |ta24|<a href="#T">T</a>|20|20|1644|<a href="#VLS">VLS</a>|1644|<a href="#VLS2">VLS2</a>|30000|<a href="#VLS2">VLS2</a>|
-|**ta25**|<a href="#T">T</a>|20|20|**1558**|<a href="#VLS">VLS</a>|**1595**|<a href="#NS2">NS2</a>|**416.08**|<a href="#PLC">PLC</a>|
-|**ta26**|<a href="#T">T</a>|20|20|**1591**|<a href="#VLS">VLS</a>|**1643**|<a href="#GR">GR</a>|**30000**|<a href="#VLS2">VLS2</a>|
-|**ta27**|<a href="#T">T</a>|20|20|**1652**|<a href="#VLS">VLS</a>|**1680**|<a href="#H">H</a>|**254.74**|<a href="#PLC">PLC</a>|
+|ta25|<a href="#T">T</a>|20|20|1595|<a href="#JSPLIB">JSPLIB</a>|1595|<a href="#NS2">NS2</a>|416.08|<a href="#PLC">PLC</a>|
+|ta26|<a href="#T">T</a>|20|20|1643|<a href="#JSPLIB">JSPLIB</a>|1643|<a href="#GR">GR</a>|30000|<a href="#VLS2">VLS2</a>|
+|ta27|<a href="#T">T</a>|20|20|1680|<a href="#JSPLIB">JSPLIB</a>|1680|<a href="#H">H</a>|254.74|<a href="#PLC">PLC</a>|
 |ta28|<a href="#T">T</a>|20|20|1603|<a href="#VLS">VLS</a>|1603|<a href="#PSV">PSV</a>|1514|<a href="#SS">SS</a>|
-|**ta29**|<a href="#T">T</a>|20|20|**1573**|<a href="#VLS">VLS</a>|**1625**|<a href="#H">H</a>|**93.53**|<a href="#PLC">PLC</a>|
-|**ta30**|<a href="#T">T</a>|20|20|**1519**|<a href="#VLS">VLS</a>|**1584**|<a href="#H">H</a>|**388.66**|<a href="#PLC">PLC</a>|
+|ta29|<a href="#T">T</a>|20|20|1625|<a href="#JSPLIB">JSPLIB</a>|1625|<a href="#H">H</a>|93.53|<a href="#PLC">PLC</a>|
+|**ta30**|<a href="#T">T</a>|20|20|**1562**|<a href="#JSPLIB">JSPLIB</a>|**1584**|<a href="#H">H</a>|**388.66**|<a href="#PLC">PLC</a>|
 |ta31|<a href="#T">T</a>|30|15|1764|<a href="#T">T</a>|1764|<a href="#H">H</a>|6|<a href="#SS">SS</a>|
-|**ta32**|<a href="#T">T</a>|30|15|**1774**|<a href="#T">T</a>|**1784**|<a href="#S2">S2</a>|||
-|**ta33**|<a href="#T">T</a>|30|15|**1788**|<a href="#VLS">VLS</a>|**1791**|<a href="#PSV">PSV</a>|**457.55**|<a href="#PLC">PLC</a>|
-|**ta34**|<a href="#T">T</a>|30|15|**1828**|<a href="#T">T</a>|**1829**|<a href="#H">H</a>|**315.71**|<a href="#PLC">PLC</a>|
+|**ta32**|<a href="#T">T</a>|30|15|**1774**|<a href="#T">T</a>|**1783**|<a href="#JSPLIB">JSPLIB</a>|||
+|ta33|<a href="#T">T</a>|30|15|1791|<a href="#JSPLIB">JSPLIB</a>|1791|<a href="#PSV">PSV</a>|457.55|<a href="#PLC">PLC</a>|
+|ta34|<a href="#T">T</a>|30|15|1828|<a href="#T">T</a>|1828|<a href="#JSPLIB">JSPLIB</a>|||
 |ta35|<a href="#T">T</a>|30|15|2007|<a href="#V">V</a>|2007|<a href="#PM">PM</a>|0.56|<a href="#PLC">PLC</a>|
 |ta36|<a href="#T">T</a>|30|15|1819|<a href="#V">V</a>|1819|<a href="#H">H</a>|15|<a href="#SS">SS</a>|
 |ta37|<a href="#T">T</a>|30|15|1771|<a href="#T">T</a>|1771|<a href="#GR">GR</a>|652.24|<a href="#PLC">PLC</a>|
 |ta38|<a href="#T">T</a>|30|15|1673|<a href="#T">T</a>|1673|<a href="#H">H</a>|45|<a href="#SS">SS</a>|
 |ta39|<a href="#T">T</a>|30|15|1795|<a href="#V">V</a>|1795|<a href="#H">H</a>|6|<a href="#SS">SS</a>|
-|**ta40**|<a href="#T">T</a>|30|15|**1651**|<a href="#VLS">VLS</a>|**1669**|<a href="#GR">GR</a>|**30000**|<a href="#VLS2">VLS2</a>|
-|**ta41**|<a href="#T">T</a>|30|20|**1906**|<a href="#VLS">VLS</a>|**2005**|<a href="#VLS2">VLS2</a>|**30000**|<a href="#VLS2">VLS2</a>|
-|**ta42**|<a href="#T">T</a>|30|20|**1884**|<a href="#VLS">VLS</a>|**1937**|<a href="#GR">GR</a>|**30000**|<a href="#VLS2">VLS2</a>|
+|**ta40**|<a href="#T">T</a>|30|15|**1658**|<a href="#JSPLIB">JSPLIB</a>|**1669**|<a href="#GR">GR</a>|**30000**|<a href="#VLS2">VLS2</a>|
+|**ta41**|<a href="#T">T</a>|30|20|**1926**|<a href="#JSPLIB">JSPLIB</a>|**2005**|<a href="#VLS2">VLS2</a>|**30000**|<a href="#VLS2">VLS2</a>|
+|**ta42**|<a href="#T">T</a>|30|20|**1900**|<a href="#JSPLIB">JSPLIB</a>|**1937**|<a href="#GR">GR</a>|**30000**|<a href="#VLS2">VLS2</a>|
 |**ta43**|<a href="#T">T</a>|30|20|**1809**|<a href="#V">V</a>|**1846**|<a href="#PLC">PLC</a>|**1726.78**|<a href="#PLC">PLC</a>|
-|**ta44**|<a href="#T">T</a>|30|20|**1948**|<a href="#VLS">VLS</a>|**1979**|<a href="#VLS2">VLS2</a>|**30000**|<a href="#VLS2">VLS2</a>|
-|**ta45**|<a href="#T">T</a>|30|20|**1997**|<a href="#V">V</a>|**2000**|<a href="#H">H</a>|**1057.79**|<a href="#PLC">PLC</a>|
-|**ta46**|<a href="#T">T</a>|30|20|**1957**|<a href="#VLS">VLS</a>|**2004**|<a href="#GR">GR</a>|**30000**|<a href="#VLS2">VLS2</a>|
-|**ta47**|<a href="#T">T</a>|30|20|**1807**|<a href="#VLS">VLS</a>|**1889**|<a href="#PLC">PLC</a>, <a href="#VLS2">VLS2</a>|**1030.88**|<a href="#PLC">PLC</a>|
-|**ta48**|<a href="#T">T</a>|30|20|**1912**|<a href="#V">V</a>|**1937**|<a href="#SS">SS</a>|**3008**|<a href="#SS">SS</a>|
-|**ta49**|<a href="#T">T</a>|30|20|**1931**|<a href="#VLS">VLS</a>|**1961**|<a href="#VLS2">VLS2</a>|**30000**|<a href="#VLS2">VLS2</a>|
-|**ta50**|<a href="#T">T</a>|30|20|**1833**|<a href="#VLS">VLS</a>|**1923**|<a href="#PLC">PLC</a>, <a href="#VLS2">VLS2</a>|**1318.05**|<a href="#PLC">PLC</a>|
+|**ta44**|<a href="#T">T</a>|30|20|**1961**|<a href="#JSPLIB">JSPLIB</a>|**1977**|<a href="#JSPLIB">JSPLIB</a>|||
+|ta45|<a href="#T">T</a>|30|20|1997|<a href="#V">V</a>|1997|<a href="#JSPLIB">JSPLIB</a>|||
+|**ta46**|<a href="#T">T</a>|30|20|**1976**|<a href="#JSPLIB">JSPLIB</a>|**2002**|<a href="#JSPLIB">JSPLIB</a>|||
+|**ta47**|<a href="#T">T</a>|30|20|**1827**|<a href="#JSPLIB">JSPLIB</a>|**1889**|<a href="#PLC">PLC</a>, <a href="#VLS2">VLS2</a>|**1030.88**|<a href="#PLC">PLC</a>|
+|**ta48**|<a href="#T">T</a>|30|20|**1921**|<a href="#JSPLIB">JSPLIB</a>|**1936**|<a href="#JSPLIB">JSPLIB</a>|||
+|**ta49**|<a href="#T">T</a>|30|20|**1938**|<a href="#JSPLIB">JSPLIB</a>|**1958**|<a href="#JSPLIB">JSPLIB</a>|||
+|**ta50**|<a href="#T">T</a>|30|20|**1848**|<a href="#JSPLIB">JSPLIB</a>|**1923**|<a href="#PLC">PLC</a>, <a href="#VLS2">VLS2</a>|**1318.05**|<a href="#PLC">PLC</a>|
 |ta51|<a href="#T">T</a>|50|15|2760|<a href="#T">T</a>|2760|<a href="#PM">PM</a>|2000|<a href="#H">H</a>|
 |ta52|<a href="#T">T</a>|50|15|2756|<a href="#T">T</a>|2756|<a href="#PM">PM</a>|2000|<a href="#H">H</a>|
 |ta53|<a href="#T">T</a>|50|15|2717|<a href="#T">T</a>|2717|<a href="#PM">PM</a>|2000|<a href="#H">H</a>|
@@ -264,9 +403,9 @@ And, needless to say, it is only populated with the information extracted from t
 |ta79|<a href="#T">T</a>|100|20|5358|<a href="#T">T</a>|5358|<a href="#PM">PM</a>|2000|<a href="#H">H</a>|
 |ta80|<a href="#T">T</a>|100|20|5183|<a href="#T">T</a>|5183|<a href="#NS">NS</a>|2000|<a href="#H">H</a>|
 |yn1|<a href="#YN">YN</a>|20|20|884|<a href="#KNF">KNF</a>|884|<a href="#ZSR">ZSR</a>|169.29|<a href="#PLC">PLC</a>|
-|**yn2**|<a href="#YN">YN</a>|20|20|**870**|<a href="#BB">BB</a>|**904**|<a href="#GR">GR</a>|**202.22**|<a href="#PLC">PLC</a>|
-|**yn3**|<a href="#YN">YN</a>|20|20|**859**|<a href="#VLS">VLS</a>|**892**|<a href="#NS2">NS2</a>|**344.15**|<a href="#PLC">PLC</a>|
-|**yn4**|<a href="#YN">YN</a>|20|20|**929**|<a href="#VLS">VLS</a>|**968**|<a href="#H">H</a>|**320.51**|<a href="#PLC">PLC</a>|
+|yn2|<a href="#YN">YN</a>|20|20|904|<a href="#JSPLIB">JSPLIB</a>|904|<a href="#GR">GR</a>|202.22|<a href="#PLC">PLC</a>|
+|yn3|<a href="#YN">YN</a>|20|20|892|<a href="#JSPLIB">JSPLIB</a>|892|<a href="#NS2">NS2</a>|344.15|<a href="#PLC">PLC</a>|
+|yn4|<a href="#YN">YN</a>|20|20|967|<a href="#JSPLIB">JSPLIB</a>|967|<a href="#JSPLIB">JSPLIB</a>|||
 
 
 ## Literature Sources
@@ -284,6 +423,7 @@ And, needless to say, it is only populated with the information extracted from t
 <dt id="AZ">AZ</dt><dd>Amirghasemi M, Zamani R (2015). “An Effective Asexual Genetic Algorithm for Solving the Job Shop Scheduling Problem.” Computers & Industrial Engineering, 83, 123-138. doi:<a href="https://doi.org/10.1016/j.cie.2015.02.011">10.1016/j.cie.2015.02.011</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC166">AZ2015AEAGAFSTJSSP</a></li>
 <dt id="B">B</dt><dd>Bierwirth C (1995). “A Generalized Permutation Approach to Job Shop Scheduling with Genetic Algorithms.” Operations-Research-Spektrum (OR Spectrum), 17(2-3), 87-92. doi:<a href="https://doi.org/10.1007/BF01719250">10.1007/BF01719250</a>, <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.52.7392&type=pdf">http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.52.7392&type=pdf</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC178">B1995AGPATJSSWGA</a></li>
 <dt id="BB">BB</dt><dd>Brinkkötter W, Brucker P (2001). “Solving Open Benchmark Instances for the Job-Shop Problem by Parallel Head-Tail Adjustments.” Journal of Scheduling, 4(1), 53-64. doi:<a href="https://doi.org/10.1002/1099-1425(200101/02">10.1002/1099-1425(200101/02)4:1<53::AID-JOS59>3.0.CO;2-Y</a>4:1<53::AID-JOS59>3.0.CO;2-Y). BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC192">BB2001SOBIFTJSPBPHTA</a></li>
+<dt id="BEL">BEL</dt><dd>Boveroux L, Ernst D, Louveaux Q (2025). “Investigating the Monte-Carlo Tree Search Approach for the Job Shop Scheduling Problem.” EURO Journal on Computational Optimization, 13, 100118. doi:<a href="https://doi.org/10.1016/j.ejco.2025.100118">10.1016/j.ejco.2025.100118</a>.</li>
 <dt id="BFW">BFW</dt><dd>Beck JC, Feng TK, Watson J (2011). “Combining Constraint Programming and Local Search for Job-Shop Scheduling.” INFORMS Journal on Computing, 23(1), 1-14. doi:<a href="https://doi.org/10.1287/ijoc.1100.0388">10.1287/ijoc.1100.0388</a>, <a href="http://cfwebprod.sandia.gov/cfdocs/CompResearch/docs/ists-sgmpcs.pdf">http://cfwebprod.sandia.gov/cfdocs/CompResearch/docs/ists-sgmpcs.pdf</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC204">BFW2011CCPALSFJSS</a></li>
 <dt id="BV">BV</dt><dd>Balas E, Vazacopoulos A (1994). “Guided Local Search with Shifting Bottleneck for Job Shop Scheduling.” Management Science Research Report MSSR–609, Graduate School of Industrial Administration (GSIA), Carnegie Mellon University, Pittsburgh, PA, USA. revised November 1995. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC217">BV1994GLSWSBFJSS</a></li>
 <dt id="BV1">BV1</dt><dd>Balas E, Vazacopoulos A (1998). “Guided Local Search with Shifting Bottleneck for Job Shop Scheduling.” Management Science, 44(2), 262-275. doi:<a href="https://doi.org/10.1287/mnsc.44.2.262">10.1287/mnsc.44.2.262</a>, reports 307 as makespan for orb07, probably a typo, as the lower bound is 397. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC230">BV1998GLSWSBFJSS</a></li>
@@ -292,6 +432,7 @@ And, needless to say, it is only populated with the information extracted from t
 <dt id="CP">CP</dt><dd>Carlier J, Pinson É (1989). “An Algorithm for Solving the Job-Shop Problem.” Management Science, 35(2), 164-176. doi:<a href="https://doi.org/10.1287/mnsc.35.2.164">10.1287/mnsc.35.2.164</a>, jstor: 2631909. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC266">CP1989AAFSTJSP</a></li>
 <dt id="CP1">CP1</dt><dd>Carlier J, Pinson É (1990). “A Practical Use of Jackson's Preemptive Schedule for Solving the Job Shop Problem.” Annals of Operations Research, 26(1-4), 269-287. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC279">CP1990APUOJPSFSTJSP</a></li>
 <dt id="CPL">CPL</dt><dd>Cheng TCE, Peng B, Lü Z (2016). “A Hybrid Evolutionary Algorithm to Solve the Job Shop Scheduling Problem.” Annals of Operations Research, 242(2), 223-237. doi:<a href="https://doi.org/10.1007/s10479-013-1332-5">10.1007/s10479-013-1332-5</a>, The paper reports 555 as average makespan of HEA for ft20, which is an obvious typo because the other columns have 1165, which is the lower bound. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC291">CPL2016AHEATSTJSSP</a></li>
+<dt id="DCT">DCT</dt><dd>Da Col G, Teppan E (2021). “Large-Scale Benchmarks for the Job Shop Scheduling Problem.” arXiv abs/2102.08778. <a href="https://arxiv.org/abs/2102.08778">https://arxiv.org/abs/2102.08778</a>.</li>
 <dt id="DMU">DMU</dt><dd>Demirkol E, Mehta SV, Uzsoy R (1996). “Benchmarking for Shop Scheduling Problems.” Research Memorandum 96-4, School of Industrial Engineering, Purdue University, West Lafayette, IN, USA. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC305">DMU1996BFSSP</a></li>
 <dt id="DMU1">DMU1</dt><dd>Demirkol E, Mehta SV, Uzsoy R (1998). “Benchmarks for Shop Scheduling Problems.” European Journal of Operational Research (EJOR), 109(1), 137-141. doi:<a href="https://doi.org/10.1016/S0377-2217(97">10.1016/S0377-2217(97)00019-2</a>00019-2). BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC316">DMU1998BFSSP</a></li>
 <dt id="DPN">DPN</dt><dd>Dao T, Pan T, Nguyen T, Pan J (2018). “Parallel Bat Algorithm for Optimizing Makespan in Job Shop Scheduling Problems.” Journal of Intelligent Manufacturing, 29(2), 451-462. doi:<a href="https://doi.org/10.1007/s10845-015-1121-x">10.1007/s10845-015-1121-x</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC329">DPNP2018PBAFOMIJSSP</a></li>
@@ -308,6 +449,7 @@ And, needless to say, it is only populated with the information extracted from t
 <dt id="HY">HY</dt><dd>Han B, Yang J (2020). “Research on Adaptive Job Shop Scheduling Problems Based on Dueling Double DQN.” IEEE Access, 8, 186474-186495. doi:<a href="https://doi.org/10.1109/ACCESS.2020.3029868">10.1109/ACCESS.2020.3029868</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC471">HY2020ROAJSSPBODDD</a></li>
 <dt id="JM">JM</dt><dd>Jain AS, Meeran S (1999). “Deterministic Job-Shop Scheduling: Past, Present and Future.” European Journal of Operational Research (EJOR), 113(2), 390-434. doi:<a href="https://doi.org/10.1016/S0377-2217(98">10.1016/S0377-2217(98)00113-1</a>00113-1). BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC482">JM1999DJSSPPAF</a></li>
 <dt id="JPD">JPD</dt><dd>Jorapur V, Puranik VS, Deshpande AS, Sharma MR (2014). “Comparative Study of Different Representations in Genetic Algorithms for Job Shop Scheduling Problem.” Journal of Software Engineering and Applications (JSEA), 7(7), 571-580. doi:<a href="https://doi.org/10.4236/jsea.2014.77053">10.4236/jsea.2014.77053</a>, <a href="http://www.scirp.org/journal/paperinformation.aspx?paperid=46670">http://www.scirp.org/journal/paperinformation.aspx?paperid=46670</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC495">JPDS2014CAODRIGAFJSSP</a></li>
+<dt id="JSPLIB">JSPLIB</dt><dd>Fernandez Pons DO (2023). “JSPLib: Job Shop Scheduling Problem Library.” <a href="https://jsplib.org/">https://jsplib.org/</a>.</li>
 <dt id="JZ">JZ</dt><dd>Jiang T, Zhang C (2018). “Application of Grey Wolf Optimization for Solving Combinatorial Problems: Job Shop and Flexible Job Shop Scheduling Cases.” IEEE Access, 6, 26231-26240. doi:<a href="https://doi.org/10.1109/ACCESS.2018.2833552">10.1109/ACCESS.2018.2833552</a>, <a href="http://ieeexplore.ieee.org/document/8355479">http://ieeexplore.ieee.org/document/8355479</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC509">JZ2018AOGWOFSCPJSAFJSSC</a></li>
 <dt id="K">K</dt><dd>Kolonko M (1999). “Some New Results on Simulated Annealing Applied to the Job Shop Scheduling Problem.” European Journal of Operational Research (EJOR), 113(1), 123-136. doi:<a href="https://doi.org/10.1016/S0377-2217(97">10.1016/S0377-2217(97)00420-7</a>00420-7). BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC522">K1999SNROSAATTJSSP</a></li>
 <dt id="K2">K2</dt><dd>Kurdi M (2015). “A New Hybrid Island Model Genetic Algorithm for Job Shop Scheduling Problem.” Computers & Industrial Engineering, 88, 273-283. doi:<a href="https://doi.org/10.1016/j.cie.2015.07.015">10.1016/j.cie.2015.07.015</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC535">K2015ANHIMGAFJSSP</a></li>
@@ -343,6 +485,7 @@ And, needless to say, it is only populated with the information extracted from t
 <dt id="SB">SB</dt><dd>Sabuncuoğlu İ, Bayiz M (1999). “Job Shop Scheduling with Beam Search.” European Journal of Operational Research (EJOR), 118(2), 390-412. doi:<a href="https://doi.org/10.1016/S0377-2217(98">10.1016/S0377-2217(98)00319-1</a>00319-1), <a href="http://yoksis.bilkent.edu.tr/doi_getpdf/articles/10.1016-S0377-2217(98)00319-1.pdf">http://yoksis.bilkent.edu.tr/doi_getpdf/articles/10.1016-S0377-2217(98)00319-1.pdf</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC916">SB1999JSSWBS</a></li>
 <dt id="SIS">SIS</dt><dd>Shi G, Iima H, Sannomiya N (1997). “New Encoding Scheme for Solving Job Shop Problems by Genetic Algorithm.” In Proceedings of the 35th IEEE Conference on Decision and Control (CDC'96), December 11-13, 1996, Kobe, Japan, volume 4, 4395-4400. ISBN 0-7803-3590-2, doi:<a href="https://doi.org/10.1109/CDC.1996.577484">10.1109/CDC.1996.577484</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC930">SIS1997NESFSJSPBGA</a></li>
 <dt id="SK">SK</dt><dd>Sakuma J, Kobayashi S (2000). “Extrapolation-Directed Crossover for Job-Shop Scheduling Problems: Complementary Combination with JOX.” In Whitley LD, Goldberg DE, Cantú-Paz E, Spector L, Parmee IC, Beyer H (eds.), Proceedings of the Genetic and Evolutionary Computation Conference (GECCO'00), July 8-12, 2000, Las Vegas, NV, USA, 973-980. ISBN 1-55860-708-0. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC943">SK2000EDCFJSSPCCWJ</a></li>
+<dt id="SL">SL</dt><dd>SchedulingLab (2022). “Job-shop instances.” GitHub repository. <a href="https://github.com/SchedulingLab/jsp-instances">https://github.com/SchedulingLab/jsp-instances</a>, source of the <code>ko</code>, <code>lta</code> and <code>mt</code> instances.</li>
 <dt id="SMM">SMM</dt><dd>Sahana SK, Mukherjee I, Mahanti PK (2018). “Parallel Artificial Bee Colony (PABC) for Job Shop Scheduling Problems.” Advances in Information Sciences and Service Sciences (AISS), 10(3), 1-11. reports 661 as result for abz9 which is below the lower bound 678 and thus not included in our data set, <a href="http://www.globalcis.org/aiss/ppl/AISS3877PPL.pdf">http://www.globalcis.org/aiss/ppl/AISS3877PPL.pdf</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC955">SMM2018PABCPFJSSP</a></li>
 <dt id="SS">SS</dt><dd>Shylo OV, Shams H (2018). “Boosting Binary Optimization via Binary Classification: A Case Study of Job Shop Scheduling.” cs.AI/math.OC abs/1808.10813, arXiv. Many results are available in the GitHub repository https://github.com/quasiquasar/gta-jobshop-data. We just use a subset (namely, samples after 3, 5, 30, and 60 minutes, and the end results) to compute statistics. The paper reports some new bks for which the creating runs are not contained in the GitHub repository, verified via email with the authors, as well as bound 6196 for both dmu74 and dmu75. Other results have been published on Prof. Shylo's website http://optimizizer.com/DMU.php for the same paper (including dmu17), <a href="https://arxiv.org/pdf/1808.10813">https://arxiv.org/pdf/1808.10813</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC969">SS2018BBOVBCACSOJSS</a></li>
 <dt id="SSS">SSS</dt><dd>Sharma N, Sharma H, Sharma A (2018). “Beer Froth Artificial Bee Colony Algorithm for Job-Shop Scheduling Problem.” Applied Soft Computing Journal (ASOC), 68, 507-524. doi:<a href="https://doi.org/10.1016/j.asoc.2018.04.001">10.1016/j.asoc.2018.04.001</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC982">SSS2018BFABCAFJSSP</a></li>
@@ -353,6 +496,7 @@ And, needless to say, it is only populated with the information extracted from t
 <dt id="VAL">VAL</dt><dd>Vaessens RJM, Aarts EHL, Lenstra JK (1996). “Job Shop Scheduling by Local Search.” INFORMS Journal on Computing, 8(3), 302-317. doi:<a href="https://doi.org/10.1287/ijoc.8.3.302">10.1287/ijoc.8.3.302</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC1036">VAL1996JSSBLS</a></li>
 <dt id="vH">vH</dt><dd>van Hoorn JJ (2015). “Job Shop Instances and Solutions.” <a href="http://jobshop.jjvh.nl">http://jobshop.jjvh.nl</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC1049">vH2015JSIAS</a></li>
 <dt id="vH2">vH2</dt><dd>van Hoorn JJ (2016). Dynamic Programming for Routing and Scheduling: Optimizing Sequences of Decisions. Ph.D. thesis, Vrije Universiteit Amsterdam, Amsterdam, The Netherlands. <a href="http://jobshop.jjvh.nl/dissertation">http://jobshop.jjvh.nl/dissertation</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC1057">vH2016DPFRASOSOD</a></li>
+<dt id="vH3">vH3</dt><dd>van Hoorn JJ (2017). “The Current State of Bounds on Benchmark Instances of the Job-Shop Scheduling Problem.” Journal of Scheduling, 21(1), 127-128. doi:<a href="https://doi.org/10.1007/s10951-017-0547-8">10.1007/s10951-017-0547-8</a>.</li>
 <dt id="VLS">VLS</dt><dd>Vilím P, Laborie P, Shaw P (2015). “Failure-Directed Search for Constraint-Based Scheduling.” In Michel L (ed.), International Conference Integration of AI and OR Techniques in Constraint Programming: Proceedings of 12th International Conference on AI and OR Techniques in Constriant Programming for Combinatorial Optimization Problems (CPAIOR'2015), May 18-22, 2015, Barcelona, Spain, volume 9075 series Lecture Notes in Computer Science (LNCS) and Theoretical Computer Science and General Issues book sub series (LNTCS), 437-453. ISBN 978-3-319-18007-6, doi:<a href="https://doi.org/10.1007/978-3-319-18008-3_30">10.1007/978-3-319-18008-3_30</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC1070">VLS2015FDSFCBS</a></li>
 <dt id="VLS2">VLS2</dt><dd>Vilím P, Laborie P, Shaw P (2015). “Failure-Directed Search for Constraint-Based Scheduling - Detailed Experimental Results.” The detailed experimental results of the paper "Failure-Directed Search for Constraint-Based Scheduling" by the same authors, in International Conference Integration of AI and OR Techniques in Constraint Programming: Proceedings of 12th International Conference on AI and OR Techniques in Constriant Programming for Combinatorial Optimization Problems (CPAIOR'2015), May 18-22, 2015, Barcelona, Spain, pages 437-453, doi:10.1007/978-3-319-18008-3_30., <a href="http://vilim.eu/petr/cpaior2015-results.pdf">http://vilim.eu/petr/cpaior2015-results.pdf</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC1086">VLS2015FDSFCBSDER</a></li>
 <dt id="W">W</dt><dd>Weise T (2019-2020). “jsspInstancesAndResults: Results, Data, and Instances of the Job Shop Scheduling Problem.” A GitHub repository with the common benchmark instances for the Job Shop Scheduling Problem as well as results from the literature, both in form of CSV files as well as R program code to access them., <a href="https://github.com/thomasWeise/jsspInstancesAndResults">https://github.com/thomasWeise/jsspInstancesAndResults</a>. BibTeX:<a href="data-raw/bibliography/bibliography.bib#LC1096">W2019JRDAIOTJSSP</a></li>

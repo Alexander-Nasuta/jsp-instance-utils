@@ -1,3 +1,5 @@
+import pathlib
+
 # Configuration file for the Sphinx documentation builder.
 #
 # For the full list of built-in configuration values, see the documentation:
@@ -56,3 +58,17 @@ autosectionlabel_maxdepth = 2
 
 # Exclude specific files
 autosectionlabel_exclude_files = ['README.md']
+
+# -- Instance pages ----------------------------------------------------------
+# The pages of the individual instances are located at 'instances-by-family/<family>/<instance>.md'
+
+INSTANCE_PAGES = [
+    page.relative_to(pathlib.Path(__file__).parent).with_suffix("").as_posix()
+    for page in pathlib.Path(__file__).parent.glob("instances-by-family/*/*.md")
+    if page.stem != page.parent.name  # page of the family
+]
+
+suppress_warnings = [
+    "myst.header",  # the instance pages start with a second level heading
+    *(f"autosectionlabel.{page}" for page in INSTANCE_PAGES),  # all instance pages have the same section names
+]

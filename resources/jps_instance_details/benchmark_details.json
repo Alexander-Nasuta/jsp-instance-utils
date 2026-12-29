@@ -21,7 +21,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "abz8": {
         "lower_bound": 648,
@@ -37,7 +37,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu01": {
         "lower_bound": 2501,
@@ -61,7 +61,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu04": {
         "lower_bound": 2601,
@@ -77,7 +77,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu06": {
         "lower_bound": 3042,
@@ -141,7 +141,7 @@
         "jobs": 30,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu14": {
         "lower_bound": 3394,
@@ -149,7 +149,7 @@
         "jobs": 30,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu15": {
         "lower_bound": 3343,
@@ -157,7 +157,7 @@
         "jobs": 30,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu16": {
         "lower_bound": 3734,
@@ -181,7 +181,7 @@
         "jobs": 30,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu19": {
         "lower_bound": 3672,
@@ -205,7 +205,7 @@
         "jobs": 40,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu22": {
         "lower_bound": 4725,
@@ -213,7 +213,7 @@
         "jobs": 40,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu23": {
         "lower_bound": 4668,
@@ -221,7 +221,7 @@
         "jobs": 40,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu24": {
         "lower_bound": 4648,
@@ -229,7 +229,7 @@
         "jobs": 40,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu25": {
         "lower_bound": 4164,
@@ -237,7 +237,7 @@
         "jobs": 40,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu26": {
         "lower_bound": 4647,
@@ -245,7 +245,7 @@
         "jobs": 40,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu27": {
         "lower_bound": 4848,
@@ -253,7 +253,7 @@
         "jobs": 40,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu28": {
         "lower_bound": 4692,
@@ -261,7 +261,7 @@
         "jobs": 40,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu29": {
         "lower_bound": 4691,
@@ -269,7 +269,7 @@
         "jobs": 40,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu30": {
         "lower_bound": 4732,
@@ -277,7 +277,7 @@
         "jobs": 40,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu31": {
         "lower_bound": 5640,
@@ -285,7 +285,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu32": {
         "lower_bound": 5927,
@@ -309,7 +309,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu35": {
         "lower_bound": 5635,
@@ -325,7 +325,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu37": {
         "lower_bound": 5851,
@@ -333,7 +333,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu38": {
         "lower_bound": 5713,
@@ -341,7 +341,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu39": {
         "lower_bound": 5747,
@@ -349,7 +349,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu40": {
         "lower_bound": 5577,
@@ -357,7 +357,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "dmu41": {
         "lower_bound": 3007,
@@ -869,7 +869,7 @@
         "jobs": 15,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "la22": {
         "lower_bound": 927,
@@ -877,7 +877,7 @@
         "jobs": 15,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "la23": {
         "lower_bound": 1032,
@@ -893,7 +893,7 @@
         "jobs": 15,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "la25": {
         "lower_bound": 977,
@@ -901,7 +901,7 @@
         "jobs": 15,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "la26": {
         "lower_bound": 1218,
@@ -917,7 +917,7 @@
         "jobs": 20,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "la28": {
         "lower_bound": 1216,
@@ -933,7 +933,7 @@
         "jobs": 20,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "la30": {
         "lower_bound": 1355,
@@ -989,7 +989,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "la37": {
         "lower_bound": 1397,
@@ -997,7 +997,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "la38": {
         "lower_bound": 1196,
@@ -1005,7 +1005,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "la39": {
         "lower_bound": 1233,
@@ -1013,7 +1013,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "la40": {
         "lower_bound": 1222,
@@ -1021,7 +1021,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "orb01": {
         "lower_bound": 1059,
@@ -1109,7 +1109,7 @@
         "jobs": 20,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "swv02": {
         "lower_bound": 1475,
@@ -1117,7 +1117,7 @@
         "jobs": 20,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "swv03": {
         "lower_bound": 1398,
@@ -1125,7 +1125,7 @@
         "jobs": 20,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "swv04": {
         "lower_bound": 1464,
@@ -1133,7 +1133,7 @@
         "jobs": 20,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "swv05": {
         "lower_bound": 1424,
@@ -1141,7 +1141,7 @@
         "jobs": 20,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "swv06": {
         "lower_bound": 1630,
@@ -1189,7 +1189,7 @@
         "jobs": 50,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "swv12": {
         "lower_bound": 2972,
@@ -1205,7 +1205,7 @@
         "jobs": 50,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "swv14": {
         "lower_bound": 2968,
@@ -1213,7 +1213,7 @@
         "jobs": 50,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "swv15": {
         "lower_bound": 2885,
@@ -1221,7 +1221,7 @@
         "jobs": 50,
         "machines": 10,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "swv16": {
         "lower_bound": 2924,
@@ -1277,7 +1277,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta03": {
         "lower_bound": 1218,
@@ -1285,7 +1285,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta04": {
         "lower_bound": 1175,
@@ -1293,7 +1293,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta05": {
         "lower_bound": 1224,
@@ -1301,7 +1301,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta06": {
         "lower_bound": 1238,
@@ -1309,7 +1309,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta07": {
         "lower_bound": 1227,
@@ -1317,7 +1317,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta08": {
         "lower_bound": 1217,
@@ -1325,7 +1325,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta09": {
         "lower_bound": 1274,
@@ -1333,7 +1333,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta10": {
         "lower_bound": 1241,
@@ -1341,7 +1341,7 @@
         "jobs": 15,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta11": {
         "lower_bound": 1357,
@@ -1349,7 +1349,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta12": {
         "lower_bound": 1367,
@@ -1357,7 +1357,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta13": {
         "lower_bound": 1342,
@@ -1365,7 +1365,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta14": {
         "lower_bound": 1345,
@@ -1373,7 +1373,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta15": {
         "lower_bound": 1339,
@@ -1381,7 +1381,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta16": {
         "lower_bound": 1360,
@@ -1389,7 +1389,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta17": {
         "lower_bound": 1462,
@@ -1397,7 +1397,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta18": {
         "lower_bound": 1377,
@@ -1413,7 +1413,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta20": {
         "lower_bound": 1348,
@@ -1421,7 +1421,7 @@
         "jobs": 20,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta21": {
         "lower_bound": 1642,
@@ -1429,7 +1429,7 @@
         "jobs": 20,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta22": {
         "lower_bound": 1561,
@@ -1453,7 +1453,7 @@
         "jobs": 20,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta25": {
         "lower_bound": 1558,
@@ -1485,7 +1485,7 @@
         "jobs": 20,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta29": {
         "lower_bound": 1573,
@@ -1509,7 +1509,7 @@
         "jobs": 30,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta32": {
         "lower_bound": 1774,
@@ -1541,7 +1541,7 @@
         "jobs": 30,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta36": {
         "lower_bound": 1819,
@@ -1549,7 +1549,7 @@
         "jobs": 30,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta37": {
         "lower_bound": 1771,
@@ -1557,7 +1557,7 @@
         "jobs": 30,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta38": {
         "lower_bound": 1673,
@@ -1565,7 +1565,7 @@
         "jobs": 30,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta39": {
         "lower_bound": 1795,
@@ -1573,7 +1573,7 @@
         "jobs": 30,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta40": {
         "lower_bound": 1651,
@@ -1669,7 +1669,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta52": {
         "lower_bound": 2756,
@@ -1677,7 +1677,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta53": {
         "lower_bound": 2717,
@@ -1685,7 +1685,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta54": {
         "lower_bound": 2839,
@@ -1693,7 +1693,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta55": {
         "lower_bound": 2679,
@@ -1701,7 +1701,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta56": {
         "lower_bound": 2781,
@@ -1709,7 +1709,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta57": {
         "lower_bound": 2943,
@@ -1717,7 +1717,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta58": {
         "lower_bound": 2885,
@@ -1725,7 +1725,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta59": {
         "lower_bound": 2655,
@@ -1733,7 +1733,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta60": {
         "lower_bound": 2723,
@@ -1741,7 +1741,7 @@
         "jobs": 50,
         "machines": 15,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta61": {
         "lower_bound": 2868,
@@ -1749,7 +1749,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta62": {
         "lower_bound": 2869,
@@ -1757,7 +1757,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta63": {
         "lower_bound": 2755,
@@ -1765,7 +1765,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta64": {
         "lower_bound": 2702,
@@ -1773,7 +1773,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta65": {
         "lower_bound": 2725,
@@ -1781,7 +1781,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta66": {
         "lower_bound": 2845,
@@ -1789,7 +1789,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta67": {
         "lower_bound": 2825,
@@ -1797,7 +1797,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta68": {
         "lower_bound": 2784,
@@ -1805,7 +1805,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta69": {
         "lower_bound": 3071,
@@ -1813,7 +1813,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta70": {
         "lower_bound": 2995,
@@ -1821,7 +1821,7 @@
         "jobs": 50,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta71": {
         "lower_bound": 5464,
@@ -1829,7 +1829,7 @@
         "jobs": 100,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta72": {
         "lower_bound": 5181,
@@ -1837,7 +1837,7 @@
         "jobs": 100,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta73": {
         "lower_bound": 5568,
@@ -1845,7 +1845,7 @@
         "jobs": 100,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta74": {
         "lower_bound": 5339,
@@ -1853,7 +1853,7 @@
         "jobs": 100,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta75": {
         "lower_bound": 5392,
@@ -1861,7 +1861,7 @@
         "jobs": 100,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta76": {
         "lower_bound": 5342,
@@ -1869,7 +1869,7 @@
         "jobs": 100,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta77": {
         "lower_bound": 5436,
@@ -1877,7 +1877,7 @@
         "jobs": 100,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta78": {
         "lower_bound": 5394,
@@ -1885,7 +1885,7 @@
         "jobs": 100,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta79": {
         "lower_bound": 5358,
@@ -1893,7 +1893,7 @@
         "jobs": 100,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "ta80": {
         "lower_bound": 5183,
@@ -1901,7 +1901,7 @@
         "jobs": 100,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "yn01": {
         "lower_bound": 884,
@@ -1909,7 +1909,7 @@
         "jobs": 20,
         "machines": 20,
         "n_solutions": 0,
-        "lb_optimal": false
+        "lb_optimal": true
     },
     "yn02": {
         "lower_bound": 870,

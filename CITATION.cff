@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the following publication."
+title: "Job Shop Scheduling Problem Benchmark Instances"
+type: software
+authors:
+  - family-names: Nasuta
+    given-names: Alexander
+    affiliation: "RWTH Aachen University"
+    orcid: "https://orcid.org/0009-0007-5111-6774"
+license: MIT
+repository-code: "https://github.com/Alexander-Nasuta/jsp-instance-utils"
+url: "https://jsp-instance-utils.readthedocs.io/en/latest/"
+keywords:
+  - Job Shop Problem
+  - Dataset
+  - FAIR Data
+preferred-citation:
+  type: article
+  title: "A Python Toolkit for Standardized Job Shop Scheduling Benchmark Instances"
+  authors:
+    - family-names: Nasuta
+      given-names: Alexander
+      affiliation: "RWTH Aachen University"
+      orcid: "https://orcid.org/0009-0007-5111-6774"
+    - family-names: Zhou
+      given-names: Hans Aoyang
+      affiliation: "RWTH Aachen University"
+      orcid: "https://orcid.org/0000-0002-7768-4303"
+    - family-names: Abdelrazeq
+      given-names: Anas
+      affiliation: "RWTH Aachen University"
+      orcid: "https://orcid.org/0000-0002-8450-2889"
+    - family-names: Schmitt
+      given-names: Robert H.
+      affiliation: "RWTH Aachen University"
+      orcid: "https://orcid.org/0000-0002-0011-5962"
+  doi: 10.5281/zenodo.16735320
+  url: "https://zenodo.org/doi/10.5281/zenodo.16735320"
+  publisher:
+    name: Zenodo
+  year: 2025
+  license: CC-BY-4.0

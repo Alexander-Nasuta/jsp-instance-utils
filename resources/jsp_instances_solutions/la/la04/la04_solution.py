@@ -1,0 +1,61 @@
+# solution of the instance 'la04' with a makespan of 590
+# source: computed with OR-Tools (CP-SAT)
+import pandas as pd
+from jsp_vis.console import gantt_chart_console
+
+df = pd.DataFrame([
+    {'Task': 'Job 0', 'Start': 0, 'Finish': 12, 'Resource': 'Machine 0'},
+    {'Task': 'Job 0', 'Start': 304, 'Finish': 398, 'Resource': 'Machine 2'},
+    {'Task': 'Job 0', 'Start': 398, 'Finish': 490, 'Resource': 'Machine 3'},
+    {'Task': 'Job 0', 'Start': 490, 'Finish': 581, 'Resource': 'Machine 4'},
+    {'Task': 'Job 0', 'Start': 581, 'Finish': 588, 'Resource': 'Machine 1'},
+    {'Task': 'Job 1', 'Start': 147, 'Finish': 166, 'Resource': 'Machine 1'},
+    {'Task': 'Job 1', 'Start': 216, 'Finish': 227, 'Resource': 'Machine 3'},
+    {'Task': 'Job 1', 'Start': 236, 'Finish': 302, 'Resource': 'Machine 4'},
+    {'Task': 'Job 1', 'Start': 398, 'Finish': 419, 'Resource': 'Machine 2'},
+    {'Task': 'Job 1', 'Start': 502, 'Finish': 589, 'Resource': 'Machine 0'},
+    {'Task': 'Job 2', 'Start': 45, 'Finish': 59, 'Resource': 'Machine 1'},
+    {'Task': 'Job 2', 'Start': 59, 'Finish': 134, 'Resource': 'Machine 0'},
+    {'Task': 'Job 2', 'Start': 134, 'Finish': 147, 'Resource': 'Machine 3'},
+    {'Task': 'Job 2', 'Start': 149, 'Finish': 165, 'Resource': 'Machine 4'},
+    {'Task': 'Job 2', 'Start': 471, 'Finish': 491, 'Resource': 'Machine 2'},
+    {'Task': 'Job 3', 'Start': 61, 'Finish': 156, 'Resource': 'Machine 2'},
+    {'Task': 'Job 3', 'Start': 165, 'Finish': 231, 'Resource': 'Machine 4'},
+    {'Task': 'Job 3', 'Start': 279, 'Finish': 286, 'Resource': 'Machine 0'},
+    {'Task': 'Job 3', 'Start': 295, 'Finish': 302, 'Resource': 'Machine 3'},
+    {'Task': 'Job 3', 'Start': 398, 'Finish': 475, 'Resource': 'Machine 1'},
+    {'Task': 'Job 4', 'Start': 0, 'Finish': 45, 'Resource': 'Machine 1'},
+    {'Task': 'Job 4', 'Start': 45, 'Finish': 51, 'Resource': 'Machine 3'},
+    {'Task': 'Job 4', 'Start': 51, 'Finish': 140, 'Resource': 'Machine 4'},
+    {'Task': 'Job 4', 'Start': 140, 'Finish': 155, 'Resource': 'Machine 0'},
+    {'Task': 'Job 4', 'Start': 491, 'Finish': 525, 'Resource': 'Machine 2'},
+    {'Task': 'Job 5', 'Start': 51, 'Finish': 128, 'Resource': 'Machine 3'},
+    {'Task': 'Job 5', 'Start': 210, 'Finish': 230, 'Resource': 'Machine 2'},
+    {'Task': 'Job 5', 'Start': 286, 'Finish': 362, 'Resource': 'Machine 0'},
+    {'Task': 'Job 5', 'Start': 400, 'Finish': 488, 'Resource': 'Machine 4'},
+    {'Task': 'Job 5', 'Start': 488, 'Finish': 541, 'Resource': 'Machine 1'},
+    {'Task': 'Job 6', 'Start': 230, 'Finish': 304, 'Resource': 'Machine 2'},
+    {'Task': 'Job 6', 'Start': 310, 'Finish': 398, 'Resource': 'Machine 1'},
+    {'Task': 'Job 6', 'Start': 450, 'Finish': 502, 'Resource': 'Machine 0'},
+    {'Task': 'Job 6', 'Start': 502, 'Finish': 529, 'Resource': 'Machine 3'},
+    {'Task': 'Job 6', 'Start': 581, 'Finish': 590, 'Resource': 'Machine 4'},
+    {'Task': 'Job 7', 'Start': 59, 'Finish': 147, 'Resource': 'Machine 1'},
+    {'Task': 'Job 7', 'Start': 147, 'Finish': 216, 'Resource': 'Machine 3'},
+    {'Task': 'Job 7', 'Start': 217, 'Finish': 279, 'Resource': 'Machine 0'},
+    {'Task': 'Job 7', 'Start': 302, 'Finish': 400, 'Resource': 'Machine 4'},
+    {'Task': 'Job 7', 'Start': 419, 'Finish': 471, 'Resource': 'Machine 2'},
+    {'Task': 'Job 8', 'Start': 0, 'Finish': 61, 'Resource': 'Machine 2'},
+    {'Task': 'Job 8', 'Start': 140, 'Finish': 149, 'Resource': 'Machine 4'},
+    {'Task': 'Job 8', 'Start': 155, 'Finish': 217, 'Resource': 'Machine 0'},
+    {'Task': 'Job 8', 'Start': 217, 'Finish': 269, 'Resource': 'Machine 1'},
+    {'Task': 'Job 8', 'Start': 302, 'Finish': 392, 'Resource': 'Machine 3'},
+    {'Task': 'Job 9', 'Start': 156, 'Finish': 210, 'Resource': 'Machine 2'},
+    {'Task': 'Job 9', 'Start': 231, 'Finish': 236, 'Resource': 'Machine 4'},
+    {'Task': 'Job 9', 'Start': 236, 'Finish': 295, 'Resource': 'Machine 3'},
+    {'Task': 'Job 9', 'Start': 295, 'Finish': 310, 'Resource': 'Machine 1'},
+    {'Task': 'Job 9', 'Start': 362, 'Finish': 450, 'Resource': 'Machine 0'},
+])
+num_of_machines = 5
+
+if __name__ == '__main__':
+    gantt_chart_console(df, num_of_machines)

@@ -11,7 +11,8 @@ log = logging.getLogger(__name__)
 log.setLevel(logging.INFO)
 
 
-def solve_jsp(jsp_instance: np.ndarray, plot_results: bool = True) -> (float, str, pd.DataFrame, dict):
+def solve_jsp(jsp_instance: np.ndarray, plot_results: bool = True, time_limit: float | None = None,
+              num_workers: int | None = None) -> (float, str, pd.DataFrame, dict):
     """
     :param jsp_instance: the jsp instance to solve. The jsp instance is a numpy array with the following structure:
         np.array([
@@ -27,11 +28,29 @@ def solve_jsp(jsp_instance: np.ndarray, plot_results: bool = True) -> (float, st
             ]
         ], dtype=np.int32)
 
+        Jobs may have different numbers of operations and may visit a machine more than once. Missing operations are
+        padded with -1 in both matrices and are ignored by the solver.
+
     :param plot_results: if True, the results will be plotted in a gantt chart to the console.
+
+    :param time_limit: the maximum solving time in seconds. If the limit is reached, the best solution found so far is
+             returned with the status "FEASIBLE". OR-tools can exceed the limit on some instances. By default, there is
+             no limit.
+
+    :param num_workers: the number of parallel search workers (threads), which limits the number of used cpu cores.
+             By default, OR-tools uses all available cores.
 
     :return: the makespan, the status of the solver, the gantt chart as pandas dataframe and additional information form
              the solver (or-tools cp solver).
+
+    :raises ValueError: if the instance, the time limit or the number of workers is invalid.
+    :raises RuntimeError: if no solution was found, for example because the time limit was too short.
     """
+    if time_limit is not None and not time_limit > 0:
+        raise ValueError(f"time_limit must be greater than 0, but got {time_limit}")
+    if num_workers is not None and num_workers < 1:
+        raise ValueError(f"num_workers must be at least 1, but got {num_workers}")
+
     # Create the model.
     model = cp_model.CpModel()
 
@@ -41,7 +60,19 @@ def solve_jsp(jsp_instance: np.ndarray, plot_results: bool = True) -> (float, st
     machines_count = machine_order.max() + 1  # first machine is indexed 0
     all_machines = range(machines_count)
 
-    horizon = np.sum(np.ravel(processing_times))
+    # missing operations of shorter jobs are padded with -1 in both matrices
+    is_operation = machine_order >= 0
+    if not np.array_equal(is_operation, processing_times >= 0):
+        raise ValueError("invalid jsp instance. Padding (-1) must be at the same positions in the machine order and "
+                         "the processing times.")
+
+    # operations of each job as (machine, duration) tuples without padding
+    jobs = [
+        list(zip(job_machine_order[mask], job_processing_times[mask]))
+        for job_machine_order, job_processing_times, mask in zip(machine_order, processing_times, is_operation)
+    ]
+
+    horizon = np.sum(processing_times[is_operation])
 
     # Named tuple to store information about created variables.
     task_type = collections.namedtuple('task_type', 'start end interval')
@@ -53,8 +84,8 @@ def solve_jsp(jsp_instance: np.ndarray, plot_results: bool = True) -> (float, st
     all_tasks = {}
     machine_to_intervals = collections.defaultdict(list)
 
-    for job_id, (job_machine_order, job_processing_times) in enumerate(zip(machine_order, processing_times)):
-        for task_id, (machine, duration) in enumerate(zip(job_machine_order, job_processing_times)):
+    for job_id, job in enumerate(jobs):
+        for task_id, (machine, duration) in enumerate(job):
             suffix = f'_{job_id}_{task_id}'
             start_var = model.NewIntVar(0, horizon, 'start' + suffix)
             end_var = model.NewIntVar(0, horizon, 'end' + suffix)
@@ -69,16 +100,16 @@ def solve_jsp(jsp_instance: np.ndarray, plot_results: bool = True) -> (float, st
         model.AddNoOverlap(machine_to_intervals[machine])
 
     # Precedences inside a job.
-    for job_id, job_machine_order in enumerate(machine_order):
-        for task_id in range(len(job_machine_order) - 1):
+    for job_id, job in enumerate(jobs):
+        for task_id in range(len(job) - 1):
             model.Add(all_tasks[job_id, task_id +
                                         1].start >= all_tasks[job_id, task_id].end)
 
     # Makespan objective.
     obj_var = model.NewIntVar(0, horizon, 'makespan')
     model.AddMaxEquality(obj_var, [
-        all_tasks[job_id, len(job_machine_order) - 1].end
-        for job_id, job_machine_order in enumerate(machine_order)
+        all_tasks[job_id, len(job) - 1].end
+        for job_id, job in enumerate(jobs) if job
     ])
 
     model.Minimize(obj_var)
@@ -86,6 +117,12 @@ def solve_jsp(jsp_instance: np.ndarray, plot_results: bool = True) -> (float, st
     # Solve model.
     start = time.perf_counter()
     solver = cp_model.CpSolver()
+
+    if time_limit is not None:
+        solver.parameters.max_time_in_seconds = time_limit
+    if num_workers is not None:
+        solver.parameters.num_workers = num_workers
+
     status = solver.Solve(model)
     end = time.perf_counter()
 
@@ -98,8 +135,8 @@ def solve_jsp(jsp_instance: np.ndarray, plot_results: bool = True) -> (float, st
 
         # Create one list of assigned tasks per machine.
         assigned_jobs = []
-        for job_id, (job_machine_order, job_processing_times) in enumerate(zip(machine_order, processing_times)):
-            for task_id, (machine, duration) in enumerate(zip(job_machine_order, job_processing_times)):
+        for job_id, job in enumerate(jobs):
+            for task_id, (machine, duration) in enumerate(job):
                 assigned_jobs.append({
                     'Task': f'Job {job_id}',
                     'Start': solver.Value(all_tasks[job_id, task_id].start),
@@ -130,6 +167,8 @@ def solve_jsp(jsp_instance: np.ndarray, plot_results: bool = True) -> (float, st
         }
 
         return makespan, status, df, info
+    elif status == cp_model.UNKNOWN and time_limit is not None:
+        raise RuntimeError(f"no solution found within the time limit of {time_limit} seconds.")
     else:
         log.info("could not solve jsp instance. Check if your instance is well defined.")
         raise RuntimeError("could not solve jsp instance. Check if your instance is well defined.")

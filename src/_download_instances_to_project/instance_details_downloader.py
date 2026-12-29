@@ -49,7 +49,7 @@ def download_benchmark_instances_details(target_dir: pl.Path) -> None:
             "jobs": jobs,
             "machines": machines,
             "n_solutions": no_solutions,
-            "lb_optimal": no_solutions > 0
+            "lb_optimal": lower_bound == upper_bound
         }
         jsp_instance_details[instance_name] = data
         log.info(f"adding {data} with key '{instance_name}' to details")

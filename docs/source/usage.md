@@ -30,13 +30,50 @@ from jsp_instance_utils.instances import ta01, ta01_makespan, ta01_makespan_is_o
 ```
 The `ta01` instance is a instance with 10 jobs and 10 machines and was introduced by Taillard in 1993.
 
+## Loading an Instance by its Name
+
+If the name of the instance is only known at runtime, you can load it with {py:func}`jsp_instance_utils.instance_loader.load_instance`:
+
+```python
+from jsp_instance_utils.instance_loader import load_instance, available_instances
+
+ft06 = load_instance("ft06")
+
+print(available_instances())  # ['abz5', 'abz6', ...]
+```
+
+An unknown name raises a `ValueError`.
+
+## Loading a Solution
+
+For some instances, a solution with the best known makespan is part of this package. You can load it with {py:func}`jsp_instance_utils.solution_loader.load_solution`:
+
+```python
+from jsp_instance_utils.instance_loader import load_instance
+from jsp_instance_utils.solution_loader import load_solution, evaluate_solution, available_solutions
+
+start_times = load_solution("ft06")
+makespan = evaluate_solution(load_instance("ft06"), start_times)  # 55
+
+print(available_solutions())  # ['abz5', 'abz6', ...]
+```
+
+A solution contains the start times of the operations as numpy array of shape `(n_jobs, max_operations)`, in the same order as the operations of the instance.
+Its makespan is always the best known makespan of the instance. `evaluate_solution` checks that a solution is valid and returns its makespan, so you can also use it for your own solutions.
+Jobs with fewer operations than the longest job are padded with `-1`.
+
+The solutions were computed with OR-Tools or are taken from [JSPLib](https://jsplib.org) by Diego Olivier Fernandez Pons (CC BY-SA 4.0).
+`solution_source("ft06")` returns the source of a solution. All solutions were checked with `evaluate_solution`.
+
+If there is no solution for an instance, `load_solution` raises a `ValueError`.
+
 ## Format of the Instances
 
 ```{note}
 The machines are indexed starting from 0.
 ```
 
-The instances in this package are represented as numpy arrays with shape `(n_jobs, n_machines, 2)`.
+The instances in this package are represented as numpy arrays with shape `(2, n_jobs, n_machines)`.
 here is a small example:
 
 ```python
@@ -123,6 +160,29 @@ The lowest known makespan is a {'optimal' if ta01_makespan_is_optimal else 'not 
 This code snippet yields the following output:
 
 ![ta01_screenshot](https://github.com/Alexander-Nasuta/jsp-instance-utils/raw/main/docs/source/_static/ta01-screenshot.png)
+
+### Jobs with different numbers of Operations
+
+In the `mt` and `ko` instances, the jobs have different numbers of operations and can visit a machine more than once.
+Shorter jobs are padded with `-1` at the end, in the machine matrix as well as in the processing time matrix.
+The shape of an instance is therefore `(2, n_jobs, max_operations)`.
+In all other instances, every job visits every machine exactly once, so `max_operations` equals the number of machines.
+
+```python
+from jsp_instance_utils.instances import mt00, mt00_n_machines
+
+machine_matrix, processing_times = mt00
+
+is_operation = machine_matrix >= 0  # False for padding
+total_processing_time = processing_times[is_operation].sum()
+```
+
+The number of machines cannot be read from the shape of these instances. It is available with the `_n_machines`-suffix.
+
+```{warning}
+Always filter out the padding before you use the matrices. In numpy, `-1` is a valid index that refers to the last element,
+so ignoring the padding can lead to wrong results without an error.
+```
 
 ## Reinforcement Learning Environments
 
